@@ -41,6 +41,11 @@ internal static class AutoStartManager
                 ["/create", "/tn", TaskName, "/tr", $"\"{executable}\"", "/sc", "onlogon", "/rl", "highest", "/f"])
             : Run("schtasks", ["/delete", "/tn", TaskName, "/f"]);
 
+        if (exitCode != 0)
+        {
+            HarborLog.Warn($"schtasks could not {(enabled ? "create" : "remove")} the logon task (exit code {exitCode}).");
+        }
+
         return exitCode == 0;
     }
 

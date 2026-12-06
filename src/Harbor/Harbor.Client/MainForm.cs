@@ -80,17 +80,17 @@ internal sealed class MainForm : Form
         _proxy = new UrbanProxy(environment);
         _tunnel = new SingBoxTunnel(environment);
 
-        _statusDot = CreateLabel("\u25CF", new Font("Segoe UI", 13F), Theme.Muted, new Point(20, 17));
-        _statusLabel = CreateLabel("Disconnected", Theme.Heading, Theme.Text, new Point(42, 16));
-        _statusDetail = CreateLabel(string.Empty, Theme.Body, Theme.Muted, new Point(42, 47), 310, 42);
-        _ipValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(20, 126));
-        _serverValue = CreateLabel("\u2014", Theme.Body, Theme.Text, new Point(200, 128));
+        _statusDot = CreateLabel("\u25CF", new Font("Segoe UI", 13F), Theme.Muted, new Point(20, 14));
+        _statusLabel = CreateLabel("Disconnected", Theme.Heading, Theme.Text, new Point(42, 13));
+        _statusDetail = CreateLabel(string.Empty, Theme.Body, Theme.Muted, new Point(42, 44), 310, 38);
+        _ipValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(20, 118));
+        _serverValue = CreateLabel("\u2014", Theme.Body, Theme.Text, new Point(200, 120));
         _connectButton = CreateConnectButton();
         _countryBox = CreateCountryBox();
         _refreshButton = CreateRefreshButton();
-        _downValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(20, 34));
-        _upValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(138, 34));
-        _durationValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(256, 34));
+        _downValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(20, 30));
+        _upValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(138, 30));
+        _durationValue = CreateLabel("\u2014", Theme.Value, Theme.Text, new Point(256, 30));
         _startWithWindows = CreateCheckBox("Start Harbor when I sign in", new Point(0, 0));
         _connectOnLaunch = CreateCheckBox("Connect when Harbor starts", new Point(0, 28));
 
@@ -104,6 +104,12 @@ internal sealed class MainForm : Form
         UpdateUi();
 
         _tick.Start();
+    }
+
+    protected override void OnHandleCreated(EventArgs e)
+    {
+        base.OnHandleCreated(e);
+        NativeTheme.ApplyDarkTitleBar(this);
     }
 
     protected override async void OnShown(EventArgs e)
@@ -134,7 +140,7 @@ internal sealed class MainForm : Form
         SuspendLayout();
 
         Text = "Harbor";
-        ClientSize = new Size(420, 720);
+        ClientSize = new Size(420, 660);
         FormBorderStyle = FormBorderStyle.FixedSingle;
         MaximizeBox = false;
         StartPosition = FormStartPosition.CenterScreen;
@@ -155,10 +161,10 @@ internal sealed class MainForm : Form
         };
 
         root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 84));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 264));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 76));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 240));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 92));
         root.RowStyles.Add(new RowStyle(SizeType.Absolute, 104));
-        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 120));
         root.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         root.RowStyles.Add(new RowStyle(SizeType.Absolute, 128));
 
@@ -178,8 +184,8 @@ internal sealed class MainForm : Form
     {
         Panel panel = new() { Dock = DockStyle.Fill, BackColor = Theme.Background };
 
-        Label title = CreateLabel("HARBOR", Theme.Title, Theme.Accent, new Point(24, 20));
-        Label subtitle = CreateLabel("System-wide VPN", Theme.Caption, Theme.Muted, new Point(26, 54));
+        Label title = CreateLabel("HARBOR", Theme.Title, Theme.Accent, new Point(24, 14));
+        Label subtitle = CreateLabel("System-wide VPN", Theme.Caption, Theme.Muted, new Point(26, 46));
 
         panel.Controls.Add(title);
         panel.Controls.Add(subtitle);
@@ -199,10 +205,10 @@ internal sealed class MainForm : Form
         card.Controls.Add(_statusDot);
         card.Controls.Add(_statusLabel);
         card.Controls.Add(_statusDetail);
-        card.Controls.Add(CreateDivider(new Point(20, 96), 340));
-        card.Controls.Add(CreateLabel("EXIT IP", Theme.Caption, Theme.Muted, new Point(20, 108)));
+        card.Controls.Add(CreateDivider(new Point(20, 88), 340));
+        card.Controls.Add(CreateLabel("EXIT IP", Theme.Caption, Theme.Muted, new Point(20, 100)));
         card.Controls.Add(_ipValue);
-        card.Controls.Add(CreateLabel("SERVER", Theme.Caption, Theme.Muted, new Point(200, 108)));
+        card.Controls.Add(CreateLabel("SERVER", Theme.Caption, Theme.Muted, new Point(200, 100)));
         card.Controls.Add(_serverValue);
         card.Controls.Add(_connectButton);
 
@@ -218,8 +224,36 @@ internal sealed class MainForm : Form
             Margin = new Padding(20, 0, 20, 12),
         };
 
-        card.Controls.Add(CreateLabel("LOCATION", Theme.Caption, Theme.Muted, new Point(20, 12)));
+        card.Controls.Add(CreateLabel("LOCATION", Theme.Caption, Theme.Muted, new Point(20, 8)));
         card.Controls.Add(_countryBox);
+
+        // The native drop-down arrow is always painted with light system colours,
+        // so cover it with a themed chevron that opens the list.
+        int coverWidth = SystemInformation.VerticalScrollBarWidth + 6;
+        Panel arrow = new()
+        {
+            Location = new Point(_countryBox.Right - coverWidth, _countryBox.Top + 1),
+            Size = new Size(coverWidth, _countryBox.Height - 2),
+            BackColor = Theme.Surface,
+            Cursor = Cursors.Hand,
+        };
+
+        Label chevron = new()
+        {
+            Text = "\u25BE",
+            Dock = DockStyle.Fill,
+            TextAlign = ContentAlignment.MiddleCenter,
+            ForeColor = Theme.Muted,
+            BackColor = Color.Transparent,
+            Font = new Font("Segoe UI", 8F),
+        };
+
+        arrow.Controls.Add(chevron);
+        arrow.Click += (_, _) => OpenCountryDropDown();
+        chevron.Click += (_, _) => OpenCountryDropDown();
+
+        card.Controls.Add(arrow);
+        arrow.BringToFront();
         card.Controls.Add(_refreshButton);
 
         return card;
@@ -234,13 +268,13 @@ internal sealed class MainForm : Form
             Margin = new Padding(20, 0, 20, 12),
         };
 
-        card.Controls.Add(CreateLabel("DOWNLOAD", Theme.Caption, Theme.Muted, new Point(20, 16)));
+        card.Controls.Add(CreateLabel("DOWNLOAD", Theme.Caption, Theme.Muted, new Point(20, 12)));
         card.Controls.Add(_downValue);
-        card.Controls.Add(CreateDivider(new Point(128, 16), 1, 60));
-        card.Controls.Add(CreateLabel("UPLOAD", Theme.Caption, Theme.Muted, new Point(138, 16)));
+        card.Controls.Add(CreateDivider(new Point(128, 12), 1, 52));
+        card.Controls.Add(CreateLabel("UPLOAD", Theme.Caption, Theme.Muted, new Point(138, 12)));
         card.Controls.Add(_upValue);
-        card.Controls.Add(CreateDivider(new Point(246, 16), 1, 60));
-        card.Controls.Add(CreateLabel("DURATION", Theme.Caption, Theme.Muted, new Point(256, 16)));
+        card.Controls.Add(CreateDivider(new Point(246, 12), 1, 52));
+        card.Controls.Add(CreateLabel("DURATION", Theme.Caption, Theme.Muted, new Point(256, 12)));
         card.Controls.Add(_durationValue);
 
         return card;
@@ -259,7 +293,7 @@ internal sealed class MainForm : Form
         {
             Text = "Open logs",
             AutoSize = true,
-            Location = new Point(0, 62),
+            Location = new Point(0, 60),
             LinkColor = Theme.Accent,
             ActiveLinkColor = Theme.Accent,
             VisitedLinkColor = Theme.Accent,
@@ -273,7 +307,7 @@ internal sealed class MainForm : Form
             $"Harbor {typeof(MainForm).Assembly.GetName().Version?.ToString(3)}  \u00B7  Urban engine",
             Theme.Caption,
             Theme.Muted,
-            new Point(0, 88));
+            new Point(0, 86));
 
         panel.Controls.Add(_startWithWindows);
         panel.Controls.Add(_connectOnLaunch);
@@ -303,6 +337,10 @@ internal sealed class MainForm : Form
         _suppressSettingEvents = false;
 
         _settings.StartWithWindows = _startWithWindows.Checked;
+
+        HarborLog.Info(
+            $"settings: country={_settings.CountryCode} startWithWindows={_startWithWindows.Checked} " +
+            $"connectOnLaunch={_connectOnLaunch.Checked}");
     }
 
     private async Task ToggleAsync()
@@ -625,6 +663,17 @@ internal sealed class MainForm : Form
         return string.IsNullOrEmpty(endpoint) ? $"{country} \u00B7 {server}" : $"{country} \u00B7 {server} \u00B7 {endpoint}";
     }
 
+    private void OpenCountryDropDown()
+    {
+        if (!_countryBox.Enabled)
+        {
+            return;
+        }
+
+        _countryBox.Focus();
+        _countryBox.DroppedDown = true;
+    }
+
     private string SelectedCountryCode()
     {
         return (_countryBox.SelectedItem as CountryItem)?.Code ?? "auto";
@@ -777,8 +826,8 @@ internal sealed class MainForm : Form
         Button button = new()
         {
             Text = "Connect",
-            Location = new Point(20, 184),
-            Size = new Size(340, 48),
+            Location = new Point(20, 172),
+            Size = new Size(340, 44),
             Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
             FlatStyle = FlatStyle.Flat,
             BackColor = Theme.Accent,
@@ -798,7 +847,7 @@ internal sealed class MainForm : Form
         Button button = new()
         {
             Text = "\u21BB",
-            Location = new Point(310, 30),
+            Location = new Point(310, 24),
             Size = new Size(50, 30),
             FlatStyle = FlatStyle.Flat,
             BackColor = Theme.SurfaceHover,
@@ -817,7 +866,7 @@ internal sealed class MainForm : Form
     {
         ComboBox box = new()
         {
-            Location = new Point(20, 32),
+            Location = new Point(20, 26),
             Size = new Size(280, 26),
             DropDownStyle = ComboBoxStyle.DropDownList,
             DrawMode = DrawMode.OwnerDrawFixed,
@@ -829,6 +878,7 @@ internal sealed class MainForm : Form
         };
 
         box.DrawItem += DrawCountryItem;
+        box.HandleCreated += (_, _) => NativeTheme.ApplyDarkScrollBars(box);
 
         return box;
     }
@@ -857,16 +907,15 @@ internal sealed class MainForm : Form
 
     private static CheckBox CreateCheckBox(string text, Point location)
     {
-        return new CheckBox
+        FlatCheckBox checkBox = new()
         {
             Text = text,
-            AutoSize = true,
             Location = location,
-            ForeColor = Theme.Text,
-            BackColor = Color.Transparent,
-            FlatStyle = FlatStyle.Flat,
-            Font = Theme.Body,
         };
+
+        checkBox.Size = checkBox.GetPreferredSize(Size.Empty);
+
+        return checkBox;
     }
 
     private static Panel CreateDivider(Point location, int width, int height = 1)
