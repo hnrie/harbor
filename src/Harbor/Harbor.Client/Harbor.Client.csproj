@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>$(NetVersion)-windows</TargetFramework>
+        <UseWindowsForms>true</UseWindowsForms>
+        <EnableWindowsTargeting>true</EnableWindowsTargeting>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AssemblyName>Harbor</AssemblyName>
+        <RootNamespace>Harbor.Client</RootNamespace>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <ApplicationIcon>Assets\harbor.ico</ApplicationIcon>
+        <ApplicationDefaultFont>Segoe UI, 9pt</ApplicationDefaultFont>
+        <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\Harbor.Core\Harbor.Core.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+        <None Update="Assets\harbor.ico" CopyToOutputDirectory="Never" />
+    </ItemGroup>
+</Project>

@@ -12,16 +12,6 @@
         <Compile Include="..\..\..\..\GlobalAssemblyInfo.cs" Link="Properties\GlobalAssemblyInfo.cs" />
     </ItemGroup>
     <ItemGroup>
-        <Content Include="UrbanProxy\urban_client.py">
-            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-            <Link>UrbanProxy\urban_client.py</Link>
-        </Content>
-        <Content Include="UrbanProxy\urban_proxy.py">
-            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-            <Link>UrbanProxy\urban_proxy.py</Link>
-        </Content>
-    </ItemGroup>
-    <ItemGroup>
         <Folder Include="Properties\" />
     </ItemGroup>
     <ItemGroup>

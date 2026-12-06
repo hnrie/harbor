@@ -32,7 +32,6 @@ using ProtonVPN.Client.Logic.Connection.Contracts.RequestCreators;
 using ProtonVPN.Client.Logic.Connection.Extensions;
 using ProtonVPN.Client.Logic.Connection.GuestHole;
 using ProtonVPN.Client.Logic.Connection.Statistics;
-using ProtonVPN.Client.Logic.Connection.UrbanProxy;
 using ProtonVPN.Client.Logic.Servers.Contracts;
 using ProtonVPN.Client.Logic.Servers.Contracts.Models;
 using ProtonVPN.Client.Logic.Services.Contracts;
@@ -78,7 +77,6 @@ public class ConnectionManager : IInternalConnectionManager, IGuestHoleConnector
     private readonly IConnectionStatisticalEventsManager _statisticalEventManager;
     private readonly IConnectionKeyManager _connectionKeyManager;
     private readonly IServersUpdater _serversUpdater;
-    private readonly UrbanProxyBridge _urbanProxy;
 
     private DateTime _minReconnectionDateUtc = DateTime.MinValue;
 
@@ -140,7 +138,6 @@ public class ConnectionManager : IInternalConnectionManager, IGuestHoleConnector
         _statisticalEventManager = statisticalEventManager;
         _connectionKeyManager = connectionKeyManager;
         _serversUpdater = serversUpdater;
-        _urbanProxy = new UrbanProxyBridge(logger);
     }
 
     public async Task ConnectAsync(
@@ -161,9 +158,11 @@ public class ConnectionManager : IInternalConnectionManager, IGuestHoleConnector
 
         _logger.Info<ConnectTriggerLog>($"[CONNECTION_PROCESS] Connection attempt to: {connectionIntent}. Triggered by {connectionTrigger}.", stackTraceDepth: 2);
 
-        // Harbor: the Windows service tunnel is not used. Connect starts the
-        // local HTTP proxy from UrbanProxy/urban_proxy.py instead.
-        await ConnectThroughUrbanProxyAsync(connectionIntent);
+        await _serversUpdater.UpdateOverdueLoadsAsync();
+
+        ConnectionRequestIpcEntity request = await _connectionRequestCreator.CreateAsync(connectionIntent);
+
+        await SendRequestIfValidAsync(request);
     }
 
     public async Task ConnectToGuestHoleAsync()
@@ -207,29 +206,6 @@ public class ConnectionManager : IInternalConnectionManager, IGuestHoleConnector
             : connectionIntent.Feature;
 
         return new ConnectionIntent(locationIntent, featureIntent);
-    }
-
-    private async Task ConnectThroughUrbanProxyAsync(IConnectionIntent connectionIntent)
-    {
-        ConnectionStatus = ConnectionStatus.Connecting;
-        _eventMessageSender.Send(new ConnectionStatusChangedMessage(ConnectionStatus));
-
-        string? country = connectionIntent.Location?.GetCountryCode();
-        try
-        {
-            await _urbanProxy.ConnectAsync(country, CancellationToken.None);
-            ConnectionStatus = ConnectionStatus.Connected;
-            _eventMessageSender.Send(new ConnectionStatusChangedMessage(ConnectionStatus));
-        }
-        catch (Exception ex)
-        {
-            _logger.Error<ConnectionErrorLog>($"[{UrbanProxyBridge.BrandName}] proxy connect failed: {ex.Message}");
-            await _urbanProxy.DisconnectAsync();
-            ConnectionStatus = ConnectionStatus.Disconnected;
-            CurrentConnectionDetails = null;
-            _eventMessageSender.Send(new ConnectionStatusChangedMessage(ConnectionStatus));
-            throw;
-        }
     }
 
     private async Task<bool> SendRequestIfValidAsync(ConnectionRequestIpcEntity request)
@@ -305,10 +281,9 @@ public class ConnectionManager : IInternalConnectionManager, IGuestHoleConnector
 
         CurrentConnectionIntent = null;
 
-        await _urbanProxy.DisconnectAsync();
-        ConnectionStatus = ConnectionStatus.Disconnected;
-        CurrentConnectionDetails = null;
-        _eventMessageSender.Send(new ConnectionStatusChangedMessage(ConnectionStatus));
+        DisconnectionRequestIpcEntity request = _disconnectionRequestCreator.Create();
+
+        await _vpnServiceCaller.DisconnectAsync(request);
     }
 
     public async Task HandleAsync(VpnStateIpcEntity message)

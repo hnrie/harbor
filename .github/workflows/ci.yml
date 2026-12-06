@@ -1,0 +1,52 @@
+name: Harbor CI
+
+on:
+  push:
+    branches:
+      - master
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    name: Core tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Test Harbor.Core
+        run: dotnet test src/Harbor/Harbor.Core.Tests/Harbor.Core.Tests.csproj -c Release
+
+      - name: Test the Urban engine
+        working-directory: src/Harbor/engine
+        run: python3 -m unittest -v test_urban.py
+
+  client:
+    name: Build client
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Publish
+        run: >
+          dotnet publish src/Harbor/Harbor.Client/Harbor.Client.csproj
+          -c Release
+          -r win-x64
+          --self-contained true
+          -o "${{ runner.temp }}/harbor"

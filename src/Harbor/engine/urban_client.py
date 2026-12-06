@@ -675,6 +675,8 @@ def main():
                     help="fetch a live proxy token for the chosen server")
     ap.add_argument("--reauth", action="store_true",
                     help="force registering a fresh anonymous user")
+    ap.add_argument("--json", action="store_true",
+                    help="print machine-readable JSON (used by the Harbor client)")
     args = ap.parse_args()
 
     c = UrbanClient()
@@ -690,9 +692,21 @@ def main():
               f"{c.endpoint_options(s)}")
 
     if args.list_countries:
-        for e in sorted(c.get_countries()["countries"]["elements"], key=lambda x: x["title"]):
-            print(f"  {e['code']['iso2']}  {e['title']:<32} "
-                  f"{len(e['servers']['elements']):>2} servers  {e['accessType']}")
+        elements = sorted(c.get_countries()["countries"]["elements"], key=lambda x: x["title"])
+        if args.json:
+            print(json.dumps([
+                {
+                    "code": e["code"]["iso2"],
+                    "name": e["title"],
+                    "servers": len(e["servers"]["elements"]),
+                    "access": e["accessType"],
+                }
+                for e in elements
+            ]))
+        else:
+            for e in elements:
+                print(f"  {e['code']['iso2']}  {e['title']:<32} "
+                      f"{len(e['servers']['elements']):>2} servers  {e['accessType']}")
 
     if args.country:
         cc, server = c.pick_endpoint(args.country)

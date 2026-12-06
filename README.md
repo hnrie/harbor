@@ -1,11 +1,61 @@
 # Harbor
 
-Connect starts the local HTTP proxy in
-`src/Client/Logic/Connection/ProtonVPN.Client.Logic.Connection/UrbanProxy`
-(`urban_proxy.py`) on `127.0.0.1:8899` instead of a WireGuard or OpenVPN tunnel.
-Push a `v*` tag to publish `harbor-win-x64.zip` on GitHub Releases.
+Harbor is a system-wide VPN client for Windows. It routes every socket on the
+machine through Urban VPN's proxy network using the API-only engine that ships
+in this repository, so it needs no browser extension and no vendor app.
 
-# Proton VPN Windows app
+## Layout
+
+| Path | What it is |
+|---|---|
+| `src/Harbor/Harbor.Client` | WinForms client: location picker, connect/disconnect, tray, throughput, autostart |
+| `src/Harbor/Harbor.Core` | Engine supervision, sing-box configuration, settings, exit-IP probe |
+| `src/Harbor/engine` | `urban_proxy.py` (local HTTP proxy) and `urban_client.py` (Urban API protocol) |
+
+## How a connection works
+
+1. `urban_proxy.py` registers an anonymous Urban user, picks an exit server and
+   listens on `127.0.0.1:8899` as a normal HTTP proxy (CONNECT for TLS).
+2. `sing-box` creates a Wintun adapter named `Harbor` with `auto_route` and
+   `strict_route`, sends all TCP through that proxy, answers DNS with DoH
+   inside the tunnel, rejects UDP/QUIC so applications fall back to TCP, and
+   keeps LAN destinations direct.
+3. The client starts and stops both processes, shows the exit IP, throughput and
+   duration, and can register itself to start at logon.
+
+Nothing outside `src/Harbor` is needed to build or ship Harbor. The rest of the
+tree is the upstream Proton VPN Windows app, kept unchanged.
+
+## Build and test
+
+```bash
+dotnet test src/Harbor/Harbor.Core.Tests/Harbor.Core.Tests.csproj -c Release
+python3 -m unittest -v test_urban.py        # inside src/Harbor/engine
+
+dotnet publish src/Harbor/Harbor.Client/Harbor.Client.csproj \
+  -c Release -r win-x64 --self-contained true -o out
+```
+
+The published folder still needs the bundled engine: `engine/sing-box.exe`,
+`engine/wintun.dll`, `engine/urban_proxy.py`, `engine/urban_client.py` and an
+embedded Python runtime in `engine/python`. `.github/workflows/release.yml`
+downloads those (pinned by SHA-256), assembles `harbor-win-x64.zip`, runs a
+system-wide smoke test on Windows and publishes the release.
+
+Push a `v*` tag to ship.
+
+## Limitations
+
+Harbor tunnels TCP through an HTTP proxy, so UDP (QUIC, some games, voice) and
+ICMP are not carried; applications that insist on UDP fail instead of falling
+back. Egress is IPv4.
+
+---
+
+# Proton VPN Windows app (upstream)
+
+The original Proton VPN client is still in this tree and builds as before.
+
 
 Copyright (c) 2023 Proton AG
 

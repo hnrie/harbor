@@ -9,9 +9,37 @@ on:
 permissions:
   contents: write
 
+env:
+  SING_BOX_VERSION: 1.14.8
+  SING_BOX_SHA256: 2d92eebbfe43cba7830eabac506309a97bf7ba6b2e8ba54543dc49baf3fb84f6
+  WINTUN_VERSION: 0.14.1
+  WINTUN_SHA256: 07c256185d6ee3652e09fa55c0b673e2624b565e02c4b9091c79ca7d2f24ef51
+  PYTHON_VERSION: 3.12.10
+  PYTHON_SHA256: 4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3
+
 jobs:
-  windows:
-    name: Build Windows client
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Test Harbor.Core
+        run: dotnet test src/Harbor/Harbor.Core.Tests/Harbor.Core.Tests.csproj -c Release
+
+      - name: Test the Urban engine
+        working-directory: src/Harbor/engine
+        run: python3 -m unittest -v test_urban.py
+
+  build:
+    name: Build Windows bundle
+    needs: test
     runs-on: windows-latest
     steps:
       - name: Checkout
@@ -22,38 +50,210 @@ jobs:
         with:
           dotnet-version: "10.0.x"
 
-      - name: Restore
-        run: dotnet restore ProtonVPN.slnx
-
       - name: Publish client
         run: >
-          dotnet publish src/Client/ProtonVPN.Client/ProtonVPN.Client.csproj
+          dotnet publish src/Harbor/Harbor.Client/Harbor.Client.csproj
           -c Release
           -r win-x64
           --self-contained true
-          -p:Platform=x64
-          -p:WindowsAppSDKSelfContained=true
-          -o "${{ runner.temp }}/harbor-win-x64"
+          -o "${{ runner.temp }}/harbor"
 
-      - name: Bundle proxy scripts
+      - name: Bundle the engine
         shell: pwsh
         run: |
-          $dest = Join-Path $env:RUNNER_TEMP "harbor-win-x64/UrbanProxy"
-          New-Item -ItemType Directory -Force -Path $dest | Out-Null
-          Copy-Item src/Client/Logic/Connection/ProtonVPN.Client.Logic.Connection/UrbanProxy/*.py $dest
-          if (-not (Test-Path "$dest/urban_proxy.py")) { throw "urban_proxy.py missing from publish output" }
+          $ErrorActionPreference = "Stop"
+
+          $out = Join-Path $env:RUNNER_TEMP "harbor"
+          $engine = Join-Path $out "engine"
+          $licenses = Join-Path $out "licenses"
+          New-Item -ItemType Directory -Force -Path $engine, $licenses | Out-Null
+
+          # Urban API client + local proxy (this repository's code).
+          Copy-Item src/Harbor/engine/urban_proxy.py, src/Harbor/engine/urban_client.py $engine
+          Copy-Item src/Harbor/engine/README.md (Join-Path $engine "README.md")
+
+          # sing-box: the userspace TCP/IP stack and TUN driver front-end.
+          $singBoxZip = Join-Path $env:RUNNER_TEMP "sing-box.zip"
+          Invoke-WebRequest -UseBasicParsing `
+            -Uri "https://github.com/SagerNet/sing-box/releases/download/v$env:SING_BOX_VERSION/sing-box-$env:SING_BOX_VERSION-windows-amd64.zip" `
+            -OutFile $singBoxZip
+          $hash = (Get-FileHash $singBoxZip -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($hash -ne $env:SING_BOX_SHA256) { throw "sing-box checksum mismatch: $hash" }
+          $singBoxDir = Join-Path $env:RUNNER_TEMP "sing-box"
+          Expand-Archive $singBoxZip -DestinationPath $singBoxDir -Force
+          $singBox = Join-Path $singBoxDir "sing-box-$env:SING_BOX_VERSION-windows-amd64"
+          Copy-Item (Join-Path $singBox "sing-box.exe"), (Join-Path $singBox "libcronet.dll") $engine
+          Copy-Item (Join-Path $singBox "LICENSE") (Join-Path $licenses "sing-box-LICENSE.txt")
+
+          # Wintun: the virtual network adapter driver used by the tunnel.
+          $wintunZip = Join-Path $env:RUNNER_TEMP "wintun.zip"
+          Invoke-WebRequest -UseBasicParsing `
+            -Uri "https://www.wintun.net/builds/wintun-$env:WINTUN_VERSION.zip" `
+            -OutFile $wintunZip
+          $hash = (Get-FileHash $wintunZip -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($hash -ne $env:WINTUN_SHA256) { throw "wintun checksum mismatch: $hash" }
+          $wintunDir = Join-Path $env:RUNNER_TEMP "wintun"
+          Expand-Archive $wintunZip -DestinationPath $wintunDir -Force
+          Copy-Item (Join-Path $wintunDir "wintun/bin/amd64/wintun.dll") $engine
+          Copy-Item (Join-Path $wintunDir "wintun/LICENSE.txt") (Join-Path $licenses "wintun-LICENSE.txt")
+
+          # Embedded Python runtime: the client must work without Python installed.
+          $pythonZip = Join-Path $env:RUNNER_TEMP "python.zip"
+          Invoke-WebRequest -UseBasicParsing `
+            -Uri "https://www.python.org/ftp/python/$env:PYTHON_VERSION/python-$env:PYTHON_VERSION-embed-amd64.zip" `
+            -OutFile $pythonZip
+          $hash = (Get-FileHash $pythonZip -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($hash -ne $env:PYTHON_SHA256) { throw "python checksum mismatch: $hash" }
+          $pythonDir = Join-Path $engine "python"
+          Expand-Archive $pythonZip -DestinationPath $pythonDir -Force
+          Invoke-WebRequest -UseBasicParsing `
+            -Uri "https://raw.githubusercontent.com/python/cpython/v$env:PYTHON_VERSION/LICENSE" `
+            -OutFile (Join-Path $licenses "python-LICENSE.txt")
+
+          # The embedded runtime boots in isolated mode, which drops the script
+          # directory from sys.path. Add the engine folder so urban_proxy.py can
+          # import urban_client.py.
+          $pth = Get-ChildItem $pythonDir -Filter "*._pth" | Select-Object -First 1
+          if (-not $pth) { throw "the embedded Python has no ._pth file" }
+          Add-Content -Path $pth.FullName -Value ".." -Encoding ascii
+
+          Copy-Item LICENSE (Join-Path $licenses "harbor-GPL-3.0.txt")
+          Copy-Item src/Harbor/PORTABLE-README.txt (Join-Path $out "README.txt")
+
+          $required = @(
+            "Harbor.exe",
+            "engine/urban_proxy.py",
+            "engine/urban_client.py",
+            "engine/sing-box.exe",
+            "engine/libcronet.dll",
+            "engine/wintun.dll",
+            "engine/python/python.exe"
+          )
+
+          foreach ($relative in $required) {
+            if (-not (Test-Path (Join-Path $out $relative))) { throw "missing from bundle: $relative" }
+          }
+
+          # The bundled runtime must be able to load the proxy, which imports
+          # urban_client.py from the engine folder.
+          $help = & (Join-Path $pythonDir "python.exe") (Join-Path $engine "urban_proxy.py") --help 2>&1
+          if ($LASTEXITCODE -ne 0) { throw "the bundled Python cannot run urban_proxy.py: $help" }
 
       - name: Zip
         shell: pwsh
         run: |
-          $src = Join-Path $env:RUNNER_TEMP "harbor-win-x64"
-          Compress-Archive -Path "$src/*" -DestinationPath harbor-win-x64.zip -Force
+          $out = Join-Path $env:RUNNER_TEMP "harbor"
+          Compress-Archive -Path "$out/*" -DestinationPath harbor-win-x64.zip -Force
 
-      - name: Publish GitHub Release
+      - name: Upload bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: harbor-win-x64
+          path: harbor-win-x64.zip
+          if-no-files-found: error
+
+  smoke:
+    name: System-wide smoke test
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 15
+    continue-on-error: true
+    steps:
+      - name: Download bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: harbor-win-x64
+          path: bundle
+
+      - name: Run the tunnel and compare the egress address
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+
+          Expand-Archive bundle/harbor-win-x64.zip -DestinationPath app -Force
+          $app = (Resolve-Path app).Path
+          $engine = Join-Path $app "engine"
+          $proxy = $null
+          $tunnel = $null
+
+          try {
+            $baseline = (Invoke-RestMethod "https://api.ipify.org")
+            Write-Host "direct egress: $baseline"
+
+            $proxy = Start-Process -FilePath (Join-Path $engine "python/python.exe") `
+              -ArgumentList @((Join-Path $engine "urban_proxy.py"), "--country", "auto", "--port", "8899") `
+              -WorkingDirectory $engine -PassThru -WindowStyle Hidden `
+              -RedirectStandardOutput proxy.log -RedirectStandardError proxy.err
+
+            $deadline = (Get-Date).AddSeconds(90)
+            $listening = $false
+
+            while ((Get-Date) -lt $deadline) {
+              $client = New-Object System.Net.Sockets.TcpClient
+              try {
+                if ($client.ConnectAsync("127.0.0.1", 8899).Wait(500) -and $client.Connected) {
+                  $listening = $true
+                  break
+                }
+              }
+              catch {
+              }
+              finally {
+                $client.Close()
+              }
+              Start-Sleep -Milliseconds 500
+            }
+
+            if (-not $listening) {
+              Get-Content proxy.log, proxy.err -ErrorAction SilentlyContinue
+              throw "the Urban proxy never started listening"
+            }
+
+            # A GUI executable returns immediately when called with &, so wait for it.
+            $configWriter = Start-Process -FilePath (Join-Path $app "Harbor.exe") `
+              -ArgumentList @("--write-singbox-config", (Join-Path $app "sing-box.json")) `
+              -Wait -PassThru -WindowStyle Hidden
+
+            if ($configWriter.ExitCode -ne 0) { throw "Harbor could not write its tunnel configuration" }
+            if (-not (Test-Path (Join-Path $app "sing-box.json"))) { throw "sing-box.json was not written" }
+
+            $tunnel = Start-Process -FilePath (Join-Path $engine "sing-box.exe") `
+              -ArgumentList @("run", "-c", (Join-Path $app "sing-box.json")) `
+              -WorkingDirectory $app -PassThru -WindowStyle Hidden `
+              -RedirectStandardOutput tunnel.log -RedirectStandardError tunnel.err
+
+            Start-Sleep -Seconds 10
+
+            $egress = (Invoke-RestMethod "https://api.ipify.org")
+            Write-Host "tunnel egress: $egress"
+
+            Get-Content tunnel.log, tunnel.err -ErrorAction SilentlyContinue | Select-Object -Last 30
+
+            if ($egress -eq $baseline) {
+              throw "traffic still left from the direct address, the tunnel did not take effect"
+            }
+          }
+          finally {
+            if ($tunnel) { Stop-Process -Id $tunnel.Id -Force -ErrorAction SilentlyContinue }
+            if ($proxy) { Stop-Process -Id $proxy.Id -Force -ErrorAction SilentlyContinue }
+          }
+
+  release:
+    name: Publish GitHub release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: harbor-win-x64
+
+      - name: Publish
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || format('v0.0.0-dispatch-{0}', github.run_number) }}
-          name: Harbor ${{ github.ref_type == 'tag' && github.ref_name || github.run_number }}
+          tag_name: ${{ github.ref_name }}
+          name: Harbor ${{ github.ref_name }}
           generate_release_notes: true
           files: harbor-win-x64.zip
           make_latest: true

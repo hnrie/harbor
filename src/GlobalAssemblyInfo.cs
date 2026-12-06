@@ -5,12 +5,12 @@ using System.Runtime.Versioning;
 // AssemblyCompany should be left empty as it is used by the .NET in forming
 // the folder path where user settings are saved.
 
-[assembly: AssemblyTitle("Harbor")]
+[assembly: AssemblyTitle("Proton VPN")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("Harbor")]
-[assembly: AssemblyProduct("Harbor")]
-[assembly: AssemblyCopyright("Copyright © 2026 Harbor")]
+[assembly: AssemblyCompany("ProtonVPN")]
+[assembly: AssemblyProduct("Proton VPN")]
+[assembly: AssemblyCopyright("Copyright © 2023 Proton AG")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
