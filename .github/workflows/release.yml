@@ -1,0 +1,59 @@
+name: Harbor release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    name: Build Windows client
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Restore
+        run: dotnet restore ProtonVPN.slnx
+
+      - name: Publish client
+        run: >
+          dotnet publish src/Client/ProtonVPN.Client/ProtonVPN.Client.csproj
+          -c Release
+          -r win-x64
+          --self-contained true
+          -p:Platform=x64
+          -p:WindowsAppSDKSelfContained=true
+          -o "${{ runner.temp }}/harbor-win-x64"
+
+      - name: Bundle proxy scripts
+        shell: pwsh
+        run: |
+          $dest = Join-Path $env:RUNNER_TEMP "harbor-win-x64/UrbanProxy"
+          New-Item -ItemType Directory -Force -Path $dest | Out-Null
+          Copy-Item src/Client/Logic/Connection/ProtonVPN.Client.Logic.Connection/UrbanProxy/*.py $dest
+          if (-not (Test-Path "$dest/urban_proxy.py")) { throw "urban_proxy.py missing from publish output" }
+
+      - name: Zip
+        shell: pwsh
+        run: |
+          $src = Join-Path $env:RUNNER_TEMP "harbor-win-x64"
+          Compress-Archive -Path "$src/*" -DestinationPath harbor-win-x64.zip -Force
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || format('v0.0.0-dispatch-{0}', github.run_number) }}
+          name: Harbor ${{ github.ref_type == 'tag' && github.ref_name || github.run_number }}
+          generate_release_notes: true
+          files: harbor-win-x64.zip
+          make_latest: true

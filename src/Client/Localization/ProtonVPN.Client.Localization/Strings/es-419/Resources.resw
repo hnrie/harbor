@@ -1,0 +1,3925 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Account_VpnPlan_Free">
+    <value>Proton VPN Free</value>
+  </data>
+  <data name="Automation_Properties_ConnectionDetails_Page">
+    <value>Página de detalles de la conexión</value>
+  </data>
+  <data name="Automation_Properties_ConnectionPreferences_Page">
+    <value>Página de preferencias de conexión</value>
+  </data>
+  <data name="Automation_Properties_Connection_Card_Component">
+    <value>Tarjeta de conexión</value>
+  </data>
+  <data name="Automation_Properties_KillSwitch_Page">
+    <value>Página del interruptor de bloqueo</value>
+  </data>
+  <data name="Automation_Properties_LocationDetails_Page">
+    <value>Página de detalles de la ubicación</value>
+  </data>
+  <data name="Automation_Properties_Login_Page">
+    <value>Página de inicio de sesión</value>
+  </data>
+  <data name="Automation_Properties_Main_Page">
+    <value>Página principal</value>
+  </data>
+  <data name="Automation_Properties_NetShield_Page">
+    <value>Página de NetShield</value>
+  </data>
+  <data name="Automation_Properties_NoServers_Page">
+    <value>Página sin servidores</value>
+  </data>
+  <data name="Automation_Properties_PortForwarding_Page">
+    <value>Página de redirección de puertos</value>
+  </data>
+  <data name="Automation_Properties_Profile_Page">
+    <value>Página de perfil</value>
+  </data>
+  <data name="Automation_Properties_Settings_Advanced_Page">
+    <value>Página de ajustes avanzados</value>
+  </data>
+  <data name="Automation_Properties_Settings_Common_Page">
+    <value>Página de ajustes comunes</value>
+  </data>
+  <data name="Automation_Properties_Settings_Page">
+    <value>Página de ajustes</value>
+  </data>
+  <data name="Automation_Properties_Sidebar">
+    <value>Barra lateral</value>
+  </data>
+  <data name="Automation_Properties_Sidebar_Connections_Countries_Page">
+    <value>Página de países</value>
+  </data>
+  <data name="Automation_Properties_Sidebar_Connections_Gateways_Page">
+    <value>Página de puertas de enlace</value>
+  </data>
+  <data name="Automation_Properties_Sidebar_Connections_Page">
+    <value>Página de conexiones</value>
+  </data>
+  <data name="Automation_Properties_Sidebar_Connections_Profiles_Page">
+    <value>Página de perfiles</value>
+  </data>
+  <data name="Automation_Properties_Sidebar_Connections_Recents_Page">
+    <value>Página de recientes</value>
+  </data>
+  <data name="Automation_Properties_Sidebar_Search_Results_Page">
+    <value>Resultados de la búsqueda</value>
+  </data>
+  <data name="Automation_Properties_SplitTunneling_Page">
+    <value>Página de túnel dividido</value>
+  </data>
+  <data name="City_Fastest">
+    <value>Ciudad más rápida</value>
+  </data>
+  <data name="City_Random">
+    <value>Ciudad aleatoria</value>
+  </data>
+  <data name="Common_Actions_Add">
+    <value>Agregar</value>
+  </data>
+  <data name="Common_Actions_Back">
+    <value>Atrás</value>
+  </data>
+  <data name="Common_Actions_Cancel">
+    <value>Cancelar</value>
+  </data>
+  <data name="Common_Actions_Change">
+    <value>Cambiar</value>
+  </data>
+  <data name="Common_Actions_Close">
+    <value>Cerrar</value>
+  </data>
+  <data name="Common_Actions_Connect">
+    <value>Conectar</value>
+  </data>
+  <data name="Common_Actions_ContactUs">
+    <value>Contáctenos</value>
+  </data>
+  <data name="Common_Actions_Delete">
+    <value>Eliminar</value>
+  </data>
+  <data name="Common_Actions_Disconnect">
+    <value>Desconectar</value>
+  </data>
+  <data name="Common_Actions_Duplicate">
+    <value>Duplicar</value>
+  </data>
+  <data name="Common_Actions_Edit">
+    <value>Editar</value>
+  </data>
+  <data name="Common_Actions_Enable">
+    <value>Activar</value>
+  </data>
+  <data name="Common_Actions_Exit_ProtonVPN">
+    <value>Salir de Proton VPN</value>
+  </data>
+  <data name="Common_Actions_GotIt">
+    <value>Entendido</value>
+  </data>
+  <data name="Common_Actions_Install">
+    <value>Instalar</value>
+  </data>
+  <data name="Common_Actions_MoveDown">
+    <value>Mover abajo</value>
+  </data>
+  <data name="Common_Actions_MoveUp">
+    <value>Mover arriba</value>
+  </data>
+  <data name="Common_Actions_Reconnect">
+    <value>Reconectar</value>
+  </data>
+  <data name="Common_Actions_Refresh">
+    <value>Actualizar</value>
+  </data>
+  <data name="Common_Actions_Remove">
+    <value>Eliminar</value>
+  </data>
+  <data name="Common_Actions_Restart">
+    <value>Reiniciar</value>
+  </data>
+  <data name="Common_Actions_Save">
+    <value>Guardar</value>
+  </data>
+  <data name="Common_Actions_TryAgain">
+    <value>Volver a intentar</value>
+  </data>
+  <data name="Common_Actions_Update">
+    <value>Actualizar</value>
+  </data>
+  <data name="Common_Actions_Upgrade">
+    <value>Cambiar a un plan superior</value>
+  </data>
+  <data name="Common_Confirmation_KillSwitch_Message">
+    <value>El interruptor de bloqueo avanzado está activado. Para usar internet sin VPN, desactive el interruptor de bloqueo avanzado.</value>
+  </data>
+  <data name="Common_Confirmation_YouWillBeDisconnectedWithKillSwitch_Message">
+    <value>El interruptor de bloqueo avanzado está activado. Si continúa, se le desconectará de internet.</value>
+  </data>
+  <data name="Common_Confirmation_YouWillBeDisconnected_Message">
+    <value>Se le desconectará de la VPN.</value>
+  </data>
+  <data name="Common_Links_LearnMore">
+    <value>Más información</value>
+  </data>
+  <data name="Common_Message_AppNotFound">
+    <value>Aplicación no encontrada</value>
+  </data>
+  <data name="Common_States_Off">
+    <value>Desactivado</value>
+  </data>
+  <data name="Common_States_On">
+    <value>Activado</value>
+  </data>
+  <data name="Common_Tags_Beta">
+    <value>BETA</value>
+    <comment>This tag indicates that this version of the app is currently in beta (early access)</comment>
+  </data>
+  <data name="Common_Tags_New">
+    <value>NUEVO</value>
+    <comment>This tag indicates that a newer version of the app is currently available</comment>
+  </data>
+  <data name="Common_Tags_Recommended">
+    <value>Recomendado</value>
+    <comment>This tag indicates that a given option in the settings is recommended by Proton</comment>
+  </data>
+  <data name="Components_Update_GetMostFromYourVpn">
+    <value>Actualice a la última versión de la aplicación para aprovechar al máximo su VPN.</value>
+  </data>
+  <data name="Components_Update_MoreLikelyIssues">
+    <value>Es más probable que tenga problemas con versiones anteriores de Proton VPN.</value>
+  </data>
+  <data name="Components_Update_UpdateAvailable">
+    <value>Actualización disponible</value>
+  </data>
+  <data name="Components_Update_UpdateProtonVpn">
+    <value>Actualizar Proton VPN</value>
+  </data>
+  <data name="Connection_Error_AllServersExcluded">
+    <value>Sus preferencias excluyen todos los servidores disponibles. Ajuste las exclusiones para conectarse.</value>
+  </data>
+  <data name="Connection_Error_AllServersExcluded_Action">
+    <value>Ubicaciones excluidas</value>
+  </data>
+  <data name="Connection_Error_ConflictingAdapter_Description">
+    <value>Para arreglarlo, cierre o desinstale la aplicación vinculada:</value>
+  </data>
+  <data name="Connection_Error_ConflictingAdapter_Title">
+    <value>Otra aplicación puede impedir la conexión de Proton VPN</value>
+  </data>
+  <data name="Connection_Error_EditProfile">
+    <value>Editar el perfil</value>
+  </data>
+  <data name="Connection_Error_MissingConnectionCertificate">
+    <value>Proton VPN no pudo obtener el certificado de autenticación debido a un problema de red.</value>
+  </data>
+  <data name="Connection_Error_MobileHotspotEnabled">
+    <value>La configuración de red de su dispositivo ha bloqueado la conexión. Esto puede deberse al uso de un punto de acceso móvil, a otra aplicación VPN o a un software de máquina virtual. Revise su configuración de red o póngase en contacto con el servicio de soporte para obtener ayuda.</value>
+  </data>
+  <data name="Connection_Error_NoServers">
+    <value>Todos los servidores en su selección no están disponibles. Amplíe la selección o intente de nuevo.</value>
+  </data>
+  <data name="Connection_Error_NoServers_Profile">
+    <value>El servidor seleccionado para «{0}» no está disponible. Seleccione un servidor diferente o inténtelo de nuevo más tarde.</value>
+    <comment>{0} is a placeholder for the profile name</comment>
+  </data>
+  <data name="Connection_Error_NoTapAdapters">
+    <value>Falta el adaptador de red.</value>
+  </data>
+  <data name="Connection_Error_ReportAnIssue">
+    <value>Reportar un problema</value>
+  </data>
+  <data name="Connection_Error_RpcServerUnavailable">
+    <value>Proton VPN no puede conectarse porque el servidor RPC no está disponible en su sistema.</value>
+  </data>
+  <data name="Connection_Error_ServerValidation">
+    <value>No se pudieron verificar los detalles del servidor. Pruebe otro servidor o reporte el problema a nuestro equipo de soporte al cliente.</value>
+  </data>
+  <data name="Connection_Error_SessionLimitReachedFreeUser">
+    <value>Alcanzó el límite máximo de dispositivos. Desconecte otro dispositivo para conectar este o contrate el plan PLUS para conectar hasta 10 dispositivos al mismo tiempo.</value>
+  </data>
+  <data name="Connection_Error_SessionLimitReachedPaidUser">
+    <value>Alcanzó el límite máximo de dispositivos. Desconecte otro dispositivo para conectar este.</value>
+  </data>
+  <data name="Connection_Error_TapAdapterInUse">
+    <value>Su adaptador de red está actualmente en uso.</value>
+  </data>
+  <data name="Connection_Error_TapRequiresUpdate">
+    <value>La versión del adaptador de red está desactualizada.</value>
+  </data>
+  <data name="Connection_Error_Title">
+    <value>Error de conexión</value>
+  </data>
+  <data name="Connection_Error_TlsCertificate">
+    <value>Hay un problema al validar el certificado del servidor VPN, lo que podría indicar que la conexión de red está siendo manipulada o que el servidor al que está intentando conectarse tiene un problema de configuración. Envíe un reporte del problema para obtener ayuda de nuestro servicio de soporte al cliente.</value>
+  </data>
+  <data name="Connection_Error_TwoFactorRequired_Description">
+    <value>Para conectarse a la VPN, vaya al portal 2FA de su organización y pulse su clave de seguridad.</value>
+  </data>
+  <data name="Connection_Error_TwoFactorRequired_Title">
+    <value>Se requiere autenticación de dos factores (2FA)</value>
+  </data>
+  <data name="Connection_Error_Unknown">
+    <value>Revise su conexión a internet e inténtelo de nuevo. Si eso no funciona, contacte a nuestro equipo de atención al cliente.
+
+Código de error: {0}</value>
+  </data>
+  <data name="Connection_Error_ViewPossibleSolutions">
+    <value>Ver soluciones</value>
+  </data>
+  <data name="Connection_Error_WireGuardAdapterInUse">
+    <value>El adaptador WireGuard de su dispositivo está en uso. Desconéctese de cualquier otra VPN que esté funcionando en su dispositivo y vuelva a intentarlo.</value>
+  </data>
+  <data name="Connection_Feedback_Question">
+    <value>¿Cómo es su conexión?</value>
+  </data>
+  <data name="Connection_Intent_AutoSelected">
+    <value>Selección automática de</value>
+    <comment>Appears in the connection card for free users. A set of flags is displayed after the text (eg. Auto-selected from [us-flag] [jp-flag]...)</comment>
+  </data>
+  <data name="Connection_Via_SecureCore">
+    <value>vía {0}</value>
+    <comment>Label used when connecting through Secure Core. {0} is a place holder for the name of the country the user is going through.</comment>
+  </data>
+  <data name="Connections_Cities_One">
+    <value>Ciudad ({0})</value>
+  </data>
+  <data name="Connections_Cities_Other">
+    <value>Ciudades ({0})</value>
+  </data>
+  <data name="Connections_City">
+    <value>Ciudad</value>
+  </data>
+  <data name="Connections_City_Restricted">
+    <value>Los servidores de esta ciudad están disponibles con VPN Plus</value>
+  </data>
+  <data name="Connections_City_UnderMaintenance">
+    <value>Todos los servidores de esta ciudad están en mantenimiento</value>
+  </data>
+  <data name="Connections_Countries_One">
+    <value>País ({0})</value>
+  </data>
+  <data name="Connections_Countries_Other">
+    <value>Países ({0})</value>
+  </data>
+  <data name="Connections_Country">
+    <value>País</value>
+  </data>
+  <data name="Connections_Country_Middle">
+    <value>País intermerdio</value>
+  </data>
+  <data name="Connections_Country_Restricted">
+    <value>Los servidores de este país están disponibles con VPN Plus</value>
+  </data>
+  <data name="Connections_Country_UnderMaintenance">
+    <value>Todos los servidores de este país están en mantenimiento.</value>
+  </data>
+  <data name="Connections_Country_UnderMaintenance_Title">
+    <value>No se puede conectar</value>
+  </data>
+  <data name="Connections_Fastest">
+    <value>La más rápida</value>
+  </data>
+  <data name="Connections_Free_Servers_One">
+    <value>Servidor gratuito</value>
+  </data>
+  <data name="Connections_Free_Servers_Other">
+    <value>Servidores gratuitos</value>
+  </data>
+  <data name="Connections_Gateway">
+    <value>Puerta de enlace</value>
+  </data>
+  <data name="Connections_Gateway_Restricted">
+    <value>Los servidores de esta puerta de enlace están disponibles con VPN Plus</value>
+  </data>
+  <data name="Connections_Gateway_UnderMaintenance">
+    <value>Todos los servidores de esta puerta de enlace están en mantenimiento</value>
+  </data>
+  <data name="Connections_Gateways_One">
+    <value>Puerta de enlace ({0})</value>
+  </data>
+  <data name="Connections_Gateways_Other">
+    <value>Puertas de enlace ({0})</value>
+  </data>
+  <data name="Connections_Gateways_Server">
+    <value>Servidor exclusivo</value>
+  </data>
+  <data name="Connections_Gateways_Servers_One">
+    <value>Servidor exclusivo ({0})</value>
+  </data>
+  <data name="Connections_Gateways_Servers_Other">
+    <value>Servidores exclusivos ({0})</value>
+  </data>
+  <data name="Connections_P2P_Cities_One">
+    <value>Ciudad P2P ({0})</value>
+  </data>
+  <data name="Connections_P2P_Cities_Other">
+    <value>Ciudades P2P ({0})</value>
+  </data>
+  <data name="Connections_P2P_Countries_One">
+    <value>País P2P ({0})</value>
+  </data>
+  <data name="Connections_P2P_Countries_Other">
+    <value>Países P2P ({0})</value>
+  </data>
+  <data name="Connections_P2P_Servers_One">
+    <value>Servidor P2P</value>
+  </data>
+  <data name="Connections_P2P_Servers_Other">
+    <value>Servidores P2P</value>
+  </data>
+  <data name="Connections_P2P_States_One">
+    <value>Estado P2P ({0})</value>
+  </data>
+  <data name="Connections_P2P_States_Other">
+    <value>Estados P2P ({0})</value>
+  </data>
+  <data name="Connections_Profiles_One">
+    <value>Perfil ({0})</value>
+  </data>
+  <data name="Connections_Profiles_Other">
+    <value>Perfiles ({0})</value>
+  </data>
+  <data name="Connections_Profiles_Create">
+    <value>Crear Perfil</value>
+    <comment>"Create profile" is more appropriate for the empty profiles page, when you have no profiles</comment>
+  </data>
+  <data name="Connections_Profiles_Delete">
+    <value>Eliminar perfil</value>
+  </data>
+  <data name="Connections_Profiles_Delete_Message">
+    <value>«{0}» se eliminará permanentemente.</value>
+    <comment>{0} is a placeholder for the name of the profile.</comment>
+  </data>
+  <data name="Connections_Profiles_Delete_Title">
+    <value>¿Eliminar perfil?</value>
+  </data>
+  <data name="Connections_Profiles_Empty_Description">
+    <value>Los perfiles son conexiones guardadas con la ubicación, el servidor y el protocolo de su elección.</value>
+  </data>
+  <data name="Connections_Profiles_Empty_Title">
+    <value>Cree su primer perfil</value>
+  </data>
+  <data name="Connections_Profiles_Location_Header">
+    <value>Seleccione la ubicación y el tipo de conexión</value>
+  </data>
+  <data name="Connections_Profiles_Name">
+    <value>Dé un nombre a su perfil</value>
+  </data>
+  <data name="Connections_Profiles_Name_Default">
+    <value>Sin título</value>
+    <comment>This will be used as the default profile name if the user creates a profile without entering a name</comment>
+  </data>
+  <data name="Connections_Profiles_Name_Duplicate">
+    <value>Copia de {0}</value>
+    <comment>This will be used as the profile name when duplicating a profile. {0} is a placeholder for the original profile name.</comment>
+  </data>
+  <data name="Connections_Profiles_New">
+    <value>Perfil nuevo</value>
+    <comment>"New profile" is more appropriate when you already have a profile</comment>
+  </data>
+  <data name="Connections_Profiles_NotAvailable_Tooltip">
+    <value>Los perfiles están disponibles con VPN Plus</value>
+    <comment>The text in the tooltip when hovering a profile and the user has a free plan</comment>
+  </data>
+  <data name="Connections_Recents_One">
+    <value>Reciente ({0})</value>
+  </data>
+  <data name="Connections_Recents_Other">
+    <value>Recientes ({0})</value>
+  </data>
+  <data name="Connections_Recents_Empty_Description">
+    <value>Consulte su historial de conexiones aquí.</value>
+  </data>
+  <data name="Connections_Recents_Empty_Title">
+    <value>Aún no hay recientes</value>
+  </data>
+  <data name="Connections_Recents_Pinned_One">
+    <value>Ancladas ({0})</value>
+  </data>
+  <data name="Connections_Recents_Pinned_Other">
+    <value>Ancladas ({0})</value>
+  </data>
+  <data name="Connections_SecureCore_Countries_One">
+    <value>País Secure Core ({0})</value>
+  </data>
+  <data name="Connections_SecureCore_Countries_Other">
+    <value>Países Secure Core ({0})</value>
+  </data>
+  <data name="Connections_SecureCore_Servers_One">
+    <value>Servidor Secure Core</value>
+  </data>
+  <data name="Connections_SecureCore_Servers_Other">
+    <value>Servidores Secure Core</value>
+  </data>
+  <data name="Connections_Server_Restricted">
+    <value>Servidor disponible con VPN Plus</value>
+  </data>
+  <data name="Connections_Server_UnderMaintenance">
+    <value>Este servidor está en mantenimiento</value>
+  </data>
+  <data name="Connections_Servers_One">
+    <value>Servidor</value>
+  </data>
+  <data name="Connections_Servers_Other">
+    <value>Servidores</value>
+  </data>
+  <data name="Connections_State">
+    <value>Estado</value>
+  </data>
+  <data name="Connections_State_Restricted">
+    <value>Los servidores de este estado están disponibles con VPN Plus.</value>
+    <comment>Message appears as a tooltip whenever a free user is trying to connect to a state. In this context, States refers to Country states (eg. Arizona, California... for USA)</comment>
+  </data>
+  <data name="Connections_State_UnderMaintenance">
+    <value>Todos los servidores de este estado están en mantenimiento.</value>
+    <comment>Message appears as a tooltip whenever all the servers from that state are under maintenance. In this context, States refers to Country states (eg. Arizona, California... for USA)</comment>
+  </data>
+  <data name="Connections_States_One">
+    <value>Estado ({0})</value>
+  </data>
+  <data name="Connections_States_Other">
+    <value>Estados ({0})</value>
+  </data>
+  <data name="Connections_Tor_Countries_One">
+    <value>País Tor ({0})</value>
+  </data>
+  <data name="Connections_Tor_Countries_Other">
+    <value>Países Tor ({0})</value>
+  </data>
+  <data name="Connections_Tor_Servers_One">
+    <value>Servidor Tor</value>
+  </data>
+  <data name="Connections_Tor_Servers_Other">
+    <value>Servidores Tor</value>
+  </data>
+  <data name="Countries">
+    <value>Países</value>
+  </data>
+  <data name="Countries_All">
+    <value>Todos</value>
+  </data>
+  <data name="Countries_P2P">
+    <value>P2P</value>
+  </data>
+  <data name="Countries_P2P_Description">
+    <value>Descargue archivos mediante redes P2P (entre pares) y mejore su experiencia de juegos y videollamadas en línea.</value>
+  </data>
+  <data name="Countries_SecureCore">
+    <value>Secure Core</value>
+  </data>
+  <data name="Countries_SecureCore_Description">
+    <value>Agregue otra capa de cifrado a su conexión VPN.</value>
+  </data>
+  <data name="Countries_ServerLoad">
+    <value>Carga del servidor</value>
+  </data>
+  <data name="Countries_SmartRouting">
+    <value>Smart Routing</value>
+  </data>
+  <data name="Countries_SmartRouting_RoutedThrough">
+    <value>Enrutamiento inteligente a través de {0}</value>
+    <comment>Label used when server is virtual. {0} is a place holder for the name of the country the server is routed through.</comment>
+  </data>
+  <data name="Countries_Tor">
+    <value>Tor</value>
+  </data>
+  <data name="Countries_Tor_Description">
+    <value>Use la red Tor sobre su conexión VPN para obtener privacidad adicional.</value>
+  </data>
+  <data name="Country_Fastest">
+    <value>País más rápido</value>
+  </data>
+  <data name="Country_Fastest_ExcludingMyCountry">
+    <value>El más rápido (excluyendo mi país)</value>
+  </data>
+  <data name="Country_Random">
+    <value>País aleatorio</value>
+  </data>
+  <data name="Country_Random_ExcludingMyCountry">
+    <value>Aleatorio (excluyendo mi país)</value>
+  </data>
+  <data name="Country_val_AD">
+    <value>Andorra</value>
+    <comment>The name of AD country</comment>
+  </data>
+  <data name="Country_val_AE">
+    <value>Emiratos Árabes Unidos</value>
+    <comment>The name of AE country</comment>
+  </data>
+  <data name="Country_val_AF">
+    <value>Afganistán</value>
+    <comment>The name of AF country</comment>
+  </data>
+  <data name="Country_val_AG">
+    <value>Antigua y Barbuda</value>
+    <comment>The name of AG country</comment>
+  </data>
+  <data name="Country_val_AI">
+    <value>Anguila</value>
+    <comment>The name of AI country</comment>
+  </data>
+  <data name="Country_val_AL">
+    <value>Albania</value>
+    <comment>The name of AL country</comment>
+  </data>
+  <data name="Country_val_AM">
+    <value>Armenia</value>
+    <comment>The name of AM country</comment>
+  </data>
+  <data name="Country_val_AO">
+    <value>Angola</value>
+    <comment>The name of AO country</comment>
+  </data>
+  <data name="Country_val_AQ">
+    <value>Antártida</value>
+    <comment>The name of AQ country</comment>
+  </data>
+  <data name="Country_val_AR">
+    <value>Argentina</value>
+    <comment>The name of AR country</comment>
+  </data>
+  <data name="Country_val_AS">
+    <value>Samoa Americana</value>
+    <comment>The name of AS country</comment>
+  </data>
+  <data name="Country_val_AT">
+    <value>Austria</value>
+    <comment>The name of AT country</comment>
+  </data>
+  <data name="Country_val_AU">
+    <value>Australia</value>
+    <comment>The name of AU country</comment>
+  </data>
+  <data name="Country_val_AW">
+    <value>Aruba</value>
+    <comment>The name of AW country</comment>
+  </data>
+  <data name="Country_val_AX">
+    <value>Islas Aland</value>
+    <comment>The name of AX country</comment>
+  </data>
+  <data name="Country_val_AZ">
+    <value>Azerbaiyán</value>
+    <comment>The name of AZ country</comment>
+  </data>
+  <data name="Country_val_BA">
+    <value>Bosnia Herzegovina</value>
+    <comment>The name of BA country</comment>
+  </data>
+  <data name="Country_val_BB">
+    <value>Barbados</value>
+    <comment>The name of BB country</comment>
+  </data>
+  <data name="Country_val_BD">
+    <value>Bangladés</value>
+    <comment>The name of BD country</comment>
+  </data>
+  <data name="Country_val_BE">
+    <value>Bélgica</value>
+    <comment>The name of BE country</comment>
+  </data>
+  <data name="Country_val_BF">
+    <value>Burkina Faso</value>
+    <comment>The name of BF country</comment>
+  </data>
+  <data name="Country_val_BG">
+    <value>Bulgaria</value>
+    <comment>The name of BG country</comment>
+  </data>
+  <data name="Country_val_BH">
+    <value>Baréin</value>
+    <comment>The name of BH country</comment>
+  </data>
+  <data name="Country_val_BI">
+    <value>Burundi</value>
+    <comment>The name of BI country</comment>
+  </data>
+  <data name="Country_val_BJ">
+    <value>Benín</value>
+    <comment>The name of BJ country</comment>
+  </data>
+  <data name="Country_val_BL">
+    <value>San Bartolomé</value>
+    <comment>The name of BL country</comment>
+  </data>
+  <data name="Country_val_BM">
+    <value>Bermudas</value>
+    <comment>The name of BM country</comment>
+  </data>
+  <data name="Country_val_BN">
+    <value>Brunéi</value>
+    <comment>The name of BN country</comment>
+  </data>
+  <data name="Country_val_BO">
+    <value>Bolivia</value>
+    <comment>The name of BO country</comment>
+  </data>
+  <data name="Country_val_BQ">
+    <value>Caribe Neerlandés</value>
+    <comment>The name of BQ country</comment>
+  </data>
+  <data name="Country_val_BR">
+    <value>Brasil</value>
+    <comment>The name of BR country</comment>
+  </data>
+  <data name="Country_val_BS">
+    <value>Bahamas</value>
+    <comment>The name of BS country</comment>
+  </data>
+  <data name="Country_val_BT">
+    <value>Bután</value>
+    <comment>The name of BT country</comment>
+  </data>
+  <data name="Country_val_BV">
+    <value>Isla Bouvet</value>
+    <comment>The name of BV country</comment>
+  </data>
+  <data name="Country_val_BW">
+    <value>Botsuana</value>
+    <comment>The name of BW country</comment>
+  </data>
+  <data name="Country_val_BY">
+    <value>Bielorrusia</value>
+    <comment>The name of BY country</comment>
+  </data>
+  <data name="Country_val_BZ">
+    <value>Belice</value>
+    <comment>The name of BZ country</comment>
+  </data>
+  <data name="Country_val_CA">
+    <value>Canadá</value>
+    <comment>The name of CA country</comment>
+  </data>
+  <data name="Country_val_CC">
+    <value>Islas Cocos (Keeling)</value>
+    <comment>The name of CC country</comment>
+  </data>
+  <data name="Country_val_CD">
+    <value>RD del Congo</value>
+    <comment>The name of CD country</comment>
+  </data>
+  <data name="Country_val_CF">
+    <value>República Centroafricana</value>
+    <comment>The name of CF country</comment>
+  </data>
+  <data name="Country_val_CG">
+    <value>Congo</value>
+    <comment>The name of CG country</comment>
+  </data>
+  <data name="Country_val_CH">
+    <value>Suiza</value>
+    <comment>The name of CH country</comment>
+  </data>
+  <data name="Country_val_CI">
+    <value>Costa de Marfil</value>
+    <comment>The name of CI country</comment>
+  </data>
+  <data name="Country_val_CK">
+    <value>Islas Cook</value>
+    <comment>The name of CK country</comment>
+  </data>
+  <data name="Country_val_CL">
+    <value>Chile</value>
+    <comment>The name of CL country</comment>
+  </data>
+  <data name="Country_val_CM">
+    <value>Camerún</value>
+    <comment>The name of CM country</comment>
+  </data>
+  <data name="Country_val_CN">
+    <value>China</value>
+    <comment>The name of CN country</comment>
+  </data>
+  <data name="Country_val_CO">
+    <value>Colombia</value>
+    <comment>The name of CO country</comment>
+  </data>
+  <data name="Country_val_CR">
+    <value>Costa Rica</value>
+    <comment>The name of CR country</comment>
+  </data>
+  <data name="Country_val_CU">
+    <value>Cuba</value>
+    <comment>The name of CU country</comment>
+  </data>
+  <data name="Country_val_CV">
+    <value>Cabo Verde</value>
+    <comment>The name of CV country</comment>
+  </data>
+  <data name="Country_val_CW">
+    <value>Curazao</value>
+    <comment>The name of CW country</comment>
+  </data>
+  <data name="Country_val_CX">
+    <value>Isla de Navidad</value>
+    <comment>The name of CX country</comment>
+  </data>
+  <data name="Country_val_CY">
+    <value>Chipre</value>
+    <comment>The name of CY country</comment>
+  </data>
+  <data name="Country_val_CZ">
+    <value>Rep. Checa</value>
+    <comment>The name of CZ country</comment>
+  </data>
+  <data name="Country_val_DE">
+    <value>Alemania</value>
+    <comment>The name of DE country</comment>
+  </data>
+  <data name="Country_val_DJ">
+    <value>Yibuti</value>
+    <comment>The name of DJ country</comment>
+  </data>
+  <data name="Country_val_DK">
+    <value>Dinamarca</value>
+    <comment>The name of DK country</comment>
+  </data>
+  <data name="Country_val_DM">
+    <value>Dominica</value>
+    <comment>The name of DM country</comment>
+  </data>
+  <data name="Country_val_DO">
+    <value>República Dominicana</value>
+    <comment>The name of DO country</comment>
+  </data>
+  <data name="Country_val_DZ">
+    <value>Argelia</value>
+    <comment>The name of DZ country</comment>
+  </data>
+  <data name="Country_val_EC">
+    <value>Ecuador</value>
+    <comment>The name of EC country</comment>
+  </data>
+  <data name="Country_val_EE">
+    <value>Estonia</value>
+    <comment>The name of EE country</comment>
+  </data>
+  <data name="Country_val_EG">
+    <value>Egipto</value>
+    <comment>The name of EG country</comment>
+  </data>
+  <data name="Country_val_EH">
+    <value>Sáhara Occidental</value>
+    <comment>The name of EH country</comment>
+  </data>
+  <data name="Country_val_ER">
+    <value>Eritrea</value>
+    <comment>The name of ER country</comment>
+  </data>
+  <data name="Country_val_ES">
+    <value>España</value>
+    <comment>The name of ES country</comment>
+  </data>
+  <data name="Country_val_ET">
+    <value>Etiopía</value>
+    <comment>The name of ET country</comment>
+  </data>
+  <data name="Country_val_FI">
+    <value>Finlandia</value>
+    <comment>The name of FI country</comment>
+  </data>
+  <data name="Country_val_FJ">
+    <value>Fiyi</value>
+    <comment>The name of FJ country</comment>
+  </data>
+  <data name="Country_val_FK">
+    <value>Islas Malvinas (Falkland)</value>
+    <comment>The name of FK country</comment>
+  </data>
+  <data name="Country_val_FM">
+    <value>Micronesia</value>
+    <comment>The name of FM country</comment>
+  </data>
+  <data name="Country_val_FO">
+    <value>Islas Faroe</value>
+    <comment>The name of FO country</comment>
+  </data>
+  <data name="Country_val_FR">
+    <value>Francia</value>
+    <comment>The name of FR country</comment>
+  </data>
+  <data name="Country_val_GA">
+    <value>Gabón</value>
+    <comment>The name of GA country</comment>
+  </data>
+  <data name="Country_val_GB">
+    <value>Reino Unido</value>
+    <comment>The name of GB country</comment>
+  </data>
+  <data name="Country_val_GD">
+    <value>Granada</value>
+    <comment>The name of GD country</comment>
+  </data>
+  <data name="Country_val_GE">
+    <value>Georgia</value>
+    <comment>The name of GE country</comment>
+  </data>
+  <data name="Country_val_GF">
+    <value>Guyana Francesa</value>
+    <comment>The name of GF country</comment>
+  </data>
+  <data name="Country_val_GG">
+    <value>Guernsey</value>
+    <comment>The name of GG country</comment>
+  </data>
+  <data name="Country_val_GH">
+    <value>Ghana</value>
+    <comment>The name of GH country</comment>
+  </data>
+  <data name="Country_val_GI">
+    <value>Gibraltar</value>
+    <comment>The name of GI country</comment>
+  </data>
+  <data name="Country_val_GL">
+    <value>Groenlandia</value>
+    <comment>The name of GL country</comment>
+  </data>
+  <data name="Country_val_GM">
+    <value>Gambia</value>
+    <comment>The name of GM country</comment>
+  </data>
+  <data name="Country_val_GN">
+    <value>Guinea</value>
+    <comment>The name of GN country</comment>
+  </data>
+  <data name="Country_val_GP">
+    <value>Guadalupe</value>
+    <comment>The name of GP country</comment>
+  </data>
+  <data name="Country_val_GQ">
+    <value>Guinea Ecuatorial</value>
+    <comment>The name of GQ country</comment>
+  </data>
+  <data name="Country_val_GR">
+    <value>Grecia</value>
+    <comment>The name of GR country</comment>
+  </data>
+  <data name="Country_val_GS">
+    <value>Islas Georgias del Sur y Sándwich del Sur</value>
+    <comment>The name of GS country</comment>
+  </data>
+  <data name="Country_val_GT">
+    <value>Guatemala</value>
+    <comment>The name of GT country</comment>
+  </data>
+  <data name="Country_val_GU">
+    <value>Guam</value>
+    <comment>The name of GU country</comment>
+  </data>
+  <data name="Country_val_GW">
+    <value>Guinea-Bisáu</value>
+    <comment>The name of GW country</comment>
+  </data>
+  <data name="Country_val_GY">
+    <value>Guayana</value>
+    <comment>The name of GY country</comment>
+  </data>
+  <data name="Country_val_HK">
+    <value>Hong Kong</value>
+    <comment>The name of HK country</comment>
+  </data>
+  <data name="Country_val_HM">
+    <value>Islas Heard y McDonald</value>
+    <comment>The name of HM country</comment>
+  </data>
+  <data name="Country_val_HN">
+    <value>Honduras</value>
+    <comment>The name of HN country</comment>
+  </data>
+  <data name="Country_val_HR">
+    <value>Croacia</value>
+    <comment>The name of HR country</comment>
+  </data>
+  <data name="Country_val_HT">
+    <value>Haití</value>
+    <comment>The name of HT country</comment>
+  </data>
+  <data name="Country_val_HU">
+    <value>Hungría</value>
+    <comment>The name of HU country</comment>
+  </data>
+  <data name="Country_val_ID">
+    <value>Indonesia</value>
+    <comment>The name of ID country</comment>
+  </data>
+  <data name="Country_val_IE">
+    <value>Irlanda</value>
+    <comment>The name of IE country</comment>
+  </data>
+  <data name="Country_val_IL">
+    <value>Israel</value>
+    <comment>The name of IL country</comment>
+  </data>
+  <data name="Country_val_IM">
+    <value>Isla de Man</value>
+    <comment>The name of IM country</comment>
+  </data>
+  <data name="Country_val_IN">
+    <value>India</value>
+    <comment>The name of IN country</comment>
+  </data>
+  <data name="Country_val_IO">
+    <value>Territorio Británico del Océano Índico</value>
+    <comment>The name of IO country</comment>
+  </data>
+  <data name="Country_val_IQ">
+    <value>Irak</value>
+    <comment>The name of IQ country</comment>
+  </data>
+  <data name="Country_val_IR">
+    <value>Irán</value>
+    <comment>The name of IR country</comment>
+  </data>
+  <data name="Country_val_IS">
+    <value>Islandia</value>
+    <comment>The name of IS country</comment>
+  </data>
+  <data name="Country_val_IT">
+    <value>Italia</value>
+    <comment>The name of IT country</comment>
+  </data>
+  <data name="Country_val_JE">
+    <value>Jersey</value>
+    <comment>The name of JE country</comment>
+  </data>
+  <data name="Country_val_JM">
+    <value>Jamaica</value>
+    <comment>The name of JM country</comment>
+  </data>
+  <data name="Country_val_JO">
+    <value>Jordania</value>
+    <comment>The name of JO country</comment>
+  </data>
+  <data name="Country_val_JP">
+    <value>Japón</value>
+    <comment>The name of JP country</comment>
+  </data>
+  <data name="Country_val_KE">
+    <value>Kenia</value>
+    <comment>The name of KE country</comment>
+  </data>
+  <data name="Country_val_KG">
+    <value>Kirguistán</value>
+    <comment>The name of KG country</comment>
+  </data>
+  <data name="Country_val_KH">
+    <value>Camboya</value>
+    <comment>The name of KH country</comment>
+  </data>
+  <data name="Country_val_KI">
+    <value>Kiribati</value>
+    <comment>The name of KI country</comment>
+  </data>
+  <data name="Country_val_KM">
+    <value>Comoras</value>
+    <comment>The name of KM country</comment>
+  </data>
+  <data name="Country_val_KN">
+    <value>San Cristóbal y Nieves</value>
+    <comment>The name of KN country</comment>
+  </data>
+  <data name="Country_val_KP">
+    <value>Corea del Norte</value>
+    <comment>The name of KP country</comment>
+  </data>
+  <data name="Country_val_KR">
+    <value>Corea del Sur</value>
+    <comment>The name of KR country</comment>
+  </data>
+  <data name="Country_val_KW">
+    <value>Kuwait</value>
+    <comment>The name of KW country</comment>
+  </data>
+  <data name="Country_val_KY">
+    <value>Islas Caimán</value>
+    <comment>The name of KY country</comment>
+  </data>
+  <data name="Country_val_KZ">
+    <value>Kazajistán</value>
+    <comment>The name of KZ country</comment>
+  </data>
+  <data name="Country_val_LA">
+    <value>Laos</value>
+    <comment>The name of LA country</comment>
+  </data>
+  <data name="Country_val_LB">
+    <value>Líbano</value>
+    <comment>The name of LB country</comment>
+  </data>
+  <data name="Country_val_LC">
+    <value>Santa Lucía</value>
+    <comment>The name of LC country</comment>
+  </data>
+  <data name="Country_val_LI">
+    <value>Liechtenstein</value>
+    <comment>The name of LI country</comment>
+  </data>
+  <data name="Country_val_LK">
+    <value>Sri Lanka</value>
+    <comment>The name of LK country</comment>
+  </data>
+  <data name="Country_val_LR">
+    <value>Liberia</value>
+    <comment>The name of LR country</comment>
+  </data>
+  <data name="Country_val_LS">
+    <value>Lesoto</value>
+    <comment>The name of LS country</comment>
+  </data>
+  <data name="Country_val_LT">
+    <value>Lituania</value>
+    <comment>The name of LT country</comment>
+  </data>
+  <data name="Country_val_LU">
+    <value>Luxemburgo</value>
+    <comment>The name of LU country</comment>
+  </data>
+  <data name="Country_val_LV">
+    <value>Letonia</value>
+    <comment>The name of LV country</comment>
+  </data>
+  <data name="Country_val_LY">
+    <value>Libia</value>
+    <comment>The name of LY country</comment>
+  </data>
+  <data name="Country_val_MA">
+    <value>Marruecos</value>
+    <comment>The name of MA country</comment>
+  </data>
+  <data name="Country_val_MC">
+    <value>Mónaco</value>
+    <comment>The name of MC country</comment>
+  </data>
+  <data name="Country_val_MD">
+    <value>Moldavia</value>
+    <comment>The name of MD country</comment>
+  </data>
+  <data name="Country_val_ME">
+    <value>Montenegro</value>
+    <comment>The name of ME country</comment>
+  </data>
+  <data name="Country_val_MF">
+    <value>San Martín (parte francesa)</value>
+    <comment>The name of MF country</comment>
+  </data>
+  <data name="Country_val_MG">
+    <value>Madagascar</value>
+    <comment>The name of MG country</comment>
+  </data>
+  <data name="Country_val_MH">
+    <value>Islas Marshall</value>
+    <comment>The name of MH country</comment>
+  </data>
+  <data name="Country_val_MK">
+    <value>Macedonia</value>
+    <comment>The name of MK country</comment>
+  </data>
+  <data name="Country_val_ML">
+    <value>Malí</value>
+    <comment>The name of ML country</comment>
+  </data>
+  <data name="Country_val_MM">
+    <value>Myanmar/Birmania</value>
+    <comment>The name of MM country</comment>
+  </data>
+  <data name="Country_val_MN">
+    <value>Mongolia</value>
+    <comment>The name of MN country</comment>
+  </data>
+  <data name="Country_val_MO">
+    <value>Macao</value>
+    <comment>The name of MO country</comment>
+  </data>
+  <data name="Country_val_MP">
+    <value>Islas Marianas del Norte</value>
+    <comment>The name of MP country</comment>
+  </data>
+  <data name="Country_val_MQ">
+    <value>Martinica</value>
+    <comment>The name of MQ country</comment>
+  </data>
+  <data name="Country_val_MR">
+    <value>Mauritania</value>
+    <comment>The name of MR country</comment>
+  </data>
+  <data name="Country_val_MS">
+    <value>Montserrat</value>
+    <comment>The name of MS country</comment>
+  </data>
+  <data name="Country_val_MT">
+    <value>Malta</value>
+    <comment>The name of MT country</comment>
+  </data>
+  <data name="Country_val_MU">
+    <value>Mauricio</value>
+    <comment>The name of MU country</comment>
+  </data>
+  <data name="Country_val_MV">
+    <value>Maldivas</value>
+    <comment>The name of MV country</comment>
+  </data>
+  <data name="Country_val_MW">
+    <value>Malaui</value>
+    <comment>The name of MW country</comment>
+  </data>
+  <data name="Country_val_MX">
+    <value>México</value>
+    <comment>The name of MX country</comment>
+  </data>
+  <data name="Country_val_MY">
+    <value>Malasia</value>
+    <comment>The name of MY country</comment>
+  </data>
+  <data name="Country_val_MZ">
+    <value>Mozambique</value>
+    <comment>The name of MZ country</comment>
+  </data>
+  <data name="Country_val_NA">
+    <value>Namibia</value>
+    <comment>The name of NA country</comment>
+  </data>
+  <data name="Country_val_NC">
+    <value>Nueva Caledonia</value>
+    <comment>The name of NC country</comment>
+  </data>
+  <data name="Country_val_NE">
+    <value>Níger</value>
+    <comment>The name of NE country</comment>
+  </data>
+  <data name="Country_val_NF">
+    <value>Isla Norfolk</value>
+    <comment>The name of NF country</comment>
+  </data>
+  <data name="Country_val_NG">
+    <value>Nigeria</value>
+    <comment>The name of NG country</comment>
+  </data>
+  <data name="Country_val_NI">
+    <value>Nicaragua</value>
+    <comment>The name of NI country</comment>
+  </data>
+  <data name="Country_val_NL">
+    <value>Países Bajos</value>
+    <comment>The name of NL country</comment>
+  </data>
+  <data name="Country_val_NO">
+    <value>Noruega</value>
+    <comment>The name of NO country</comment>
+  </data>
+  <data name="Country_val_NP">
+    <value>Nepal</value>
+    <comment>The name of NP country</comment>
+  </data>
+  <data name="Country_val_NR">
+    <value>Nauru</value>
+    <comment>The name of NR country</comment>
+  </data>
+  <data name="Country_val_NU">
+    <value>Niue</value>
+    <comment>The name of NU country</comment>
+  </data>
+  <data name="Country_val_NZ">
+    <value>Nueva Zelanda</value>
+    <comment>The name of NZ country</comment>
+  </data>
+  <data name="Country_val_OM">
+    <value>Omán</value>
+    <comment>The name of OM country</comment>
+  </data>
+  <data name="Country_val_PA">
+    <value>Panamá</value>
+    <comment>The name of PA country</comment>
+  </data>
+  <data name="Country_val_PE">
+    <value>Perú</value>
+    <comment>The name of PE country</comment>
+  </data>
+  <data name="Country_val_PF">
+    <value>Polinesia Francesa</value>
+    <comment>The name of PF country</comment>
+  </data>
+  <data name="Country_val_PG">
+    <value>Papúa Nueva Guinea</value>
+    <comment>The name of PG country</comment>
+  </data>
+  <data name="Country_val_PH">
+    <value>Filipinas</value>
+    <comment>The name of PH country</comment>
+  </data>
+  <data name="Country_val_PK">
+    <value>Pakistán</value>
+    <comment>The name of PK country</comment>
+  </data>
+  <data name="Country_val_PL">
+    <value>Polonia</value>
+    <comment>The name of PL country</comment>
+  </data>
+  <data name="Country_val_PM">
+    <value>San Pedro y Miquelón</value>
+    <comment>The name of PM country</comment>
+  </data>
+  <data name="Country_val_PN">
+    <value>Pitcairn</value>
+    <comment>The name of PN country</comment>
+  </data>
+  <data name="Country_val_PR">
+    <value>Puerto Rico</value>
+    <comment>The name of PR country</comment>
+  </data>
+  <data name="Country_val_PS">
+    <value>Palestina</value>
+    <comment>The name of PS country</comment>
+  </data>
+  <data name="Country_val_PT">
+    <value>Portugal</value>
+    <comment>The name of PT country</comment>
+  </data>
+  <data name="Country_val_PW">
+    <value>Palaos</value>
+    <comment>The name of PW country</comment>
+  </data>
+  <data name="Country_val_PY">
+    <value>Paraguay</value>
+    <comment>The name of PY country</comment>
+  </data>
+  <data name="Country_val_QA">
+    <value>Catar</value>
+    <comment>The name of QA country</comment>
+  </data>
+  <data name="Country_val_RE">
+    <value>Reunión</value>
+    <comment>The name of RE country</comment>
+  </data>
+  <data name="Country_val_RO">
+    <value>Rumania</value>
+    <comment>The name of RO country</comment>
+  </data>
+  <data name="Country_val_RS">
+    <value>Serbia</value>
+    <comment>The name of RS country</comment>
+  </data>
+  <data name="Country_val_RU">
+    <value>Rusia</value>
+    <comment>The name of RU country</comment>
+  </data>
+  <data name="Country_val_RW">
+    <value>Ruanda</value>
+    <comment>The name of RW country</comment>
+  </data>
+  <data name="Country_val_SA">
+    <value>Arabia Saudita</value>
+    <comment>The name of SA country</comment>
+  </data>
+  <data name="Country_val_SB">
+    <value>Islas Salomón</value>
+    <comment>The name of SB country</comment>
+  </data>
+  <data name="Country_val_SC">
+    <value>Seychelles</value>
+    <comment>The name of SC country</comment>
+  </data>
+  <data name="Country_val_SD">
+    <value>Sudán</value>
+    <comment>The name of SD country</comment>
+  </data>
+  <data name="Country_val_SE">
+    <value>Suecia</value>
+    <comment>The name of SE country</comment>
+  </data>
+  <data name="Country_val_SG">
+    <value>Singapur</value>
+    <comment>The name of SG country</comment>
+  </data>
+  <data name="Country_val_SH">
+    <value>Santa Helena, Ascensión y Tristán de Acuña</value>
+    <comment>The name of SH country</comment>
+  </data>
+  <data name="Country_val_SI">
+    <value>Eslovenia</value>
+    <comment>The name of SI country</comment>
+  </data>
+  <data name="Country_val_SJ">
+    <value>Svalbard y Jan Mayen</value>
+    <comment>The name of SJ country</comment>
+  </data>
+  <data name="Country_val_SK">
+    <value>Eslovaquia</value>
+    <comment>The name of SK country</comment>
+  </data>
+  <data name="Country_val_SL">
+    <value>Sierra Leona</value>
+    <comment>The name of SL country</comment>
+  </data>
+  <data name="Country_val_SM">
+    <value>San Marino</value>
+    <comment>The name of SM country</comment>
+  </data>
+  <data name="Country_val_SN">
+    <value>Senegal</value>
+    <comment>The name of SN country</comment>
+  </data>
+  <data name="Country_val_SO">
+    <value>Somalia</value>
+    <comment>The name of SO country</comment>
+  </data>
+  <data name="Country_val_SR">
+    <value>Surinam</value>
+    <comment>The name of SR country</comment>
+  </data>
+  <data name="Country_val_SS">
+    <value>Sudán del Sur</value>
+    <comment>The name of SS country</comment>
+  </data>
+  <data name="Country_val_ST">
+    <value>Santo Tomé y Príncipe</value>
+    <comment>The name of ST country</comment>
+  </data>
+  <data name="Country_val_SV">
+    <value>El Salvador</value>
+    <comment>The name of SV country</comment>
+  </data>
+  <data name="Country_val_SX">
+    <value>San Martín (parte francesa)</value>
+    <comment>The name of SX country</comment>
+  </data>
+  <data name="Country_val_SY">
+    <value>Siria</value>
+    <comment>The name of SY country</comment>
+  </data>
+  <data name="Country_val_SZ">
+    <value>Suazilandia</value>
+    <comment>The name of SZ country</comment>
+  </data>
+  <data name="Country_val_TC">
+    <value>Islas Turcas y Caicos</value>
+    <comment>The name of TC country</comment>
+  </data>
+  <data name="Country_val_TD">
+    <value>Chad</value>
+    <comment>The name of TD country</comment>
+  </data>
+  <data name="Country_val_TF">
+    <value>Territorios Australes Franceses</value>
+    <comment>The name of TF country</comment>
+  </data>
+  <data name="Country_val_TG">
+    <value>Togo</value>
+    <comment>The name of TG country</comment>
+  </data>
+  <data name="Country_val_TH">
+    <value>Tailandia</value>
+    <comment>The name of TH country</comment>
+  </data>
+  <data name="Country_val_TJ">
+    <value>Tayikistán</value>
+    <comment>The name of TJ country</comment>
+  </data>
+  <data name="Country_val_TK">
+    <value>Tokelau</value>
+    <comment>The name of TK country</comment>
+  </data>
+  <data name="Country_val_TL">
+    <value>Timor Oriental</value>
+    <comment>The name of TL country</comment>
+  </data>
+  <data name="Country_val_TM">
+    <value>Turkmenistán</value>
+    <comment>The name of TM country</comment>
+  </data>
+  <data name="Country_val_TN">
+    <value>Túnez</value>
+    <comment>The name of TN country</comment>
+  </data>
+  <data name="Country_val_TO">
+    <value>Tonga</value>
+    <comment>The name of TO country</comment>
+  </data>
+  <data name="Country_val_TR">
+    <value>Turquía</value>
+    <comment>The name of TR country</comment>
+  </data>
+  <data name="Country_val_TT">
+    <value>Trinidad y Tobago</value>
+    <comment>The name of TT country</comment>
+  </data>
+  <data name="Country_val_TV">
+    <value>Tuvalu</value>
+    <comment>The name of TV country</comment>
+  </data>
+  <data name="Country_val_TW">
+    <value>Taiwán</value>
+    <comment>The name of TW country</comment>
+  </data>
+  <data name="Country_val_TZ">
+    <value>Tanzanía</value>
+    <comment>The name of TZ country</comment>
+  </data>
+  <data name="Country_val_UA">
+    <value>Ucrania</value>
+    <comment>The name of UA country</comment>
+  </data>
+  <data name="Country_val_UG">
+    <value>Uganda</value>
+    <comment>The name of UG country</comment>
+  </data>
+  <data name="Country_val_UK">
+    <value>Reino Unido</value>
+    <comment>The name of UK country</comment>
+  </data>
+  <data name="Country_val_UM">
+    <value>Islas Ultramarinas Menores de Estados Unidos</value>
+    <comment>The name of UM country</comment>
+  </data>
+  <data name="Country_val_US">
+    <value>Estados Unidos</value>
+    <comment>The name of US country</comment>
+  </data>
+  <data name="Country_val_UY">
+    <value>Uruguay</value>
+    <comment>The name of UY country</comment>
+  </data>
+  <data name="Country_val_UZ">
+    <value>Uzbekistán</value>
+    <comment>The name of UZ country</comment>
+  </data>
+  <data name="Country_val_VA">
+    <value>Ciudad del Vaticano</value>
+    <comment>The name of VA country</comment>
+  </data>
+  <data name="Country_val_VC">
+    <value>San Vicente y las Granadinas</value>
+    <comment>The name of VC country</comment>
+  </data>
+  <data name="Country_val_VE">
+    <value>Venezuela</value>
+    <comment>The name of VE country</comment>
+  </data>
+  <data name="Country_val_VG">
+    <value>Islas Vírgenes Británicas</value>
+    <comment>The name of VG country</comment>
+  </data>
+  <data name="Country_val_VI">
+    <value>Islas Vírgenes de EE. UU.</value>
+    <comment>The name of VI country</comment>
+  </data>
+  <data name="Country_val_VN">
+    <value>Vietnam</value>
+    <comment>The name of VN country</comment>
+  </data>
+  <data name="Country_val_VU">
+    <value>Vanuatu</value>
+    <comment>The name of VU country</comment>
+  </data>
+  <data name="Country_val_WF">
+    <value>Wallis y Futuna</value>
+    <comment>The name of WF country</comment>
+  </data>
+  <data name="Country_val_WS">
+    <value>Samoa</value>
+    <comment>The name of WS country</comment>
+  </data>
+  <data name="Country_val_XK">
+    <value>Kosovo</value>
+    <comment>The name of XK country</comment>
+  </data>
+  <data name="Country_val_YE">
+    <value>Yemen</value>
+    <comment>The name of YE country</comment>
+  </data>
+  <data name="Country_val_YT">
+    <value>Mayotte</value>
+    <comment>The name of YT country</comment>
+  </data>
+  <data name="Country_val_ZA">
+    <value>Sudáfrica</value>
+    <comment>The name of ZA country</comment>
+  </data>
+  <data name="Country_val_ZM">
+    <value>Zambia</value>
+    <comment>The name of ZM country</comment>
+  </data>
+  <data name="Country_val_ZW">
+    <value>Zimbabue</value>
+    <comment>The name of ZW country</comment>
+  </data>
+  <data name="Country_val_ZZ">
+    <value>Desconocido</value>
+    <comment>The name of ZZ (unknown or not specified) country</comment>
+  </data>
+  <data name="Dialogs_BaseFilteringEngine_Description">
+    <value>El servicio Base Filtering Engine (BFE) de su dispositivo Windows está desactivado. Este servicio debe estar activado para que Proton VPN funcione correctamente.</value>
+  </data>
+  <data name="Dialogs_BaseFilteringEngine_HowToEnable">
+    <value>Cómo activar el servicio Base Filtering Engine</value>
+  </data>
+  <data name="Dialogs_BaseFilteringEngine_Title">
+    <value>Active el servicio Base Filtering Engine para continuar</value>
+  </data>
+  <data name="Dialogs_ChangeServer_GetUnlimitedServerChanges">
+    <value>Obtenga cambios de servidor ilimitados con VPN Plus.</value>
+  </data>
+  <data name="Dialogs_ChangeServer_MaximumServerChangesReached">
+    <value>Alcanzó el número máximo de cambios de servidor gratuitos por ahora</value>
+  </data>
+  <data name="Dialogs_Common_GetStarted">
+    <value>Comenzar</value>
+  </data>
+  <data name="Dialogs_Common_SubscriptionExpired">
+    <value>La suscripción expiró</value>
+  </data>
+  <data name="Dialogs_Common_UpgradeToGetPlusFeatures">
+    <value>Cambie a un plan superior para obtener acceso a servidores y funciones Plus nuevamente.</value>
+  </data>
+  <data name="Dialogs_DisabledService_Description">
+    <value>Parece que el servicio de Proton VPN está desactivado. Necesitará reactivarlo para conectarse.</value>
+  </data>
+  <data name="Dialogs_DisabledService_Title">
+    <value>Activar el servicio de Windows para continuar</value>
+  </data>
+  <data name="Dialogs_FreeConnections_Description_One">
+    <value>Proton Free le conecta automáticamente al servidor gratuito más rápido disponible en nuestro {0} país gratuito. Normalmente es el servidor más cercano a su ubicación.</value>
+  </data>
+  <data name="Dialogs_FreeConnections_Description_Other">
+    <value>Proton Free le conecta automáticamente al servidor más rápido disponible en nuestros {0} países gratuitos. Normalmente es el servidor más cercano a su ubicación.</value>
+  </data>
+  <data name="Dialogs_FreeConnections_Header_One">
+    <value>País con servidores gratuitos ({0})</value>
+  </data>
+  <data name="Dialogs_FreeConnections_Header_Other">
+    <value>Países con servidores gratuitos ({0})</value>
+  </data>
+  <data name="Dialogs_FreeConnections_Title">
+    <value>Conexiones gratuitas</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_CommentLabel">
+    <value>Cuéntenos por qué dio esa calificación</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_ErrorSubtitle">
+    <value>No se pudieron enviar sus comentarios. Verifique su conexión e inténtelo de nuevo.</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_ErrorTitle">
+    <value>Hubo un problema</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_HighRateDescription">
+    <value>10: Muy probable</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_LowRateDescription">
+    <value>0: Muy improbable</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_Optional">
+    <value>Opcional</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_ShareAnonymously">
+    <value>Compartir de forma anónima</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_SuccessSubtitle">
+    <value>Sus comentarios nos ayudan a mejorar Proton VPN.</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_SuccessTitle">
+    <value>Gracias por sus comentarios</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_Title">
+    <value>¿Qué tanto recomendaría Proton VPN a un amigo?</value>
+  </data>
+  <data name="Dialogs_NpsSurvey_TryAgain">
+    <value>Volver a intentar</value>
+  </data>
+  <data name="Dialogs_P2PDetection_Description">
+    <value>Actualice para desbloquear servidores P2P (peer-to-peer) para juegos en línea y torrents rápidos, o finalice su actividad P2P para restaurar su conexión.</value>
+  </data>
+  <data name="Dialogs_P2PDetection_Title">
+    <value>P2P no está permitido en los servidores VPN gratuitos</value>
+  </data>
+  <data name="Dialogs_P2PDetection_WindowTitle">
+    <value>Descubra VPN Plus</value>
+  </data>
+  <data name="Dialogs_ReportIssue_ContactForm_Email">
+    <value>Correo electrónico</value>
+    <comment>The label for user e-mail address in Report an issue window</comment>
+  </data>
+  <data name="Dialogs_ReportIssue_ContactForm_Email_Description">
+    <value>ejemplo@dominio.com</value>
+    <comment>The watermark text displayed in empty user e-mail text box in Report an issue window</comment>
+  </data>
+  <data name="Dialogs_ReportIssue_ContactForm_Field_MinLength">
+    <value>Mínimo {0} caracteres</value>
+    <comment>Hint shown below a Report an issue text field that has a minimum length. {0} is the minimum number of characters.</comment>
+  </data>
+  <data name="Dialogs_ReportIssue_ContactForm_IncludeLogs">
+    <value>Enviar registro de errores</value>
+    <comment>The label for the Send error logs checkbox in Report an issue window</comment>
+  </data>
+  <data name="Dialogs_ReportIssue_ContactForm_IncludeLogs_Description">
+    <value>Los registros de errores nos muestran cuál es el problema y las acciones que lo provocaron. Solo los usaremos para ayudar a nuestros ingenieros a corregir errores.</value>
+    <comment>The tooltip displayed on the Send error logs checkbox in Report an issue window</comment>
+  </data>
+  <data name="Dialogs_ReportIssue_Header">
+    <value>¿Cuál es el problema?</value>
+  </data>
+  <data name="Dialogs_ReportIssue_NoLogsWarning">
+    <value>Los registros de errores nos ayudan a entender las razones del problema. Si no los incluye, es posible que no podamos investigarlo completamente.</value>
+  </data>
+  <data name="Dialogs_ReportIssue_QuickFixes">
+    <value>Soluciones rápidas</value>
+  </data>
+  <data name="Dialogs_ReportIssue_QuickFixes_Footer">
+    <value>¿No funcionó?</value>
+  </data>
+  <data name="Dialogs_ReportIssue_QuickFixes_Header">
+    <value>Estos consejos podrían ayudarle a resolver el problema más rápido.</value>
+  </data>
+  <data name="Dialogs_ReportIssue_Result_DoneAction">
+    <value>Listo</value>
+  </data>
+  <data name="Dialogs_ReportIssue_Result_Fail">
+    <value>Se produjo un error</value>
+  </data>
+  <data name="Dialogs_ReportIssue_Result_Fail_Description">
+    <value>No se pudo enviar su reporte. Verifique la conexión y vuelva a intentarlo.</value>
+  </data>
+  <data name="Dialogs_ReportIssue_Result_Success">
+    <value>Reporte enviado</value>
+  </data>
+  <data name="Dialogs_ReportIssue_Result_Success_Description">
+    <value>Gracias por sus comentarios. Le contactaremos lo antes posible.</value>
+  </data>
+  <data name="Dialogs_ReportIssue_SendReport">
+    <value>Enviar reporte</value>
+  </data>
+  <data name="Dialogs_ReportIssue_Steps">
+    <value>Paso {0} de {1}</value>
+    <comment>Steps header for the Report an issue dialog. {0} is a placeholder for the current step. {1} is a placeholder for the total number of steps. (eg. Step 1 of 3)</comment>
+  </data>
+  <data name="Dialogs_ReportIssue_Title">
+    <value>Reportar un problema</value>
+  </data>
+  <data name="Dialogs_StreamingDetection_WindowTitle">
+    <value>Descubra VPN Plus</value>
+  </data>
+  <data name="Dialogs_StreamingWarning_Description">
+    <value>Los servidores de VPN Plus le permiten disfrutar de sus películas y programas de TV favoritos de todo el mundo.</value>
+  </data>
+  <data name="Dialogs_StreamingWarning_Title">
+    <value>Actualizar para omitir los bloqueos de VPN</value>
+  </data>
+  <data name="Dialogs_SubscriptionExpired_MaybeLater">
+    <value>Quizás más tarde</value>
+  </data>
+  <data name="Dialogs_SystemProxy_Description">
+    <value>Parece que su dispositivo está usando un servidor proxy. Esto podría interferir con la conexión VPN.</value>
+  </data>
+  <data name="Dialogs_SystemProxy_Title">
+    <value>Servidor proxy detectado</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_Antivirus">
+    <value>Desactive el software de antivirus o cortafuegos</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_Antivirus_Description">
+    <value>Estos programas pueden interferir con las conexiones VPN.</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_CheckInternet">
+    <value>Compruebe la conexión a internet</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_CheckInternet_Description">
+    <value>Asegúrese de estar en línea y que su conexión sea estable.</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_Description">
+    <value>Estas soluciones rápidas pueden ayudarle a conectarse a Proton.</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_DifferentNetwork">
+    <value>Use una red diferente</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_DifferentNetwork_Description">
+    <value>Pruebe cambiar de red WiFi o usar datos móviles en su lugar.</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_StatusPage">
+    <value>Revise nuestra página de estado</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_StatusPage_Description">
+    <value>Solo para asegurarse de que los servicios de Proton están funcionando con normalidad.</value>
+  </data>
+  <data name="Dialogs_Troubleshooting_Title">
+    <value>Ayuda con la conexión</value>
+  </data>
+  <data name="Dialogs_UpdateConfirmation_Message_KillSwitchOff">
+    <value>Esto le desconectará de la VPN. Cualquier conexión activa a internet estará desprotegida temporalmente.</value>
+  </data>
+  <data name="Dialogs_UpdateConfirmation_Message_KillSwitchOn">
+    <value>Esto le desconectará de la VPN y desactivará el interruptor de bloqueo temporalmente. Cualquier conexión activa a internet estará desprotegida temporalmente.</value>
+  </data>
+  <data name="Dialogs_UpdateConfirmation_Title_Install">
+    <value>¿Instalar la actualización?</value>
+  </data>
+  <data name="Dialogs_UpdateConfirmation_Title_Restart">
+    <value>Reinicie Proton VPN para completar la actualización</value>
+  </data>
+  <data name="Dialogs_UpdateSystemClock_Description">
+    <value>Parece que el reloj del sistema está desincronizado. Esto puede causar problemas al conectarse a la VPN.</value>
+  </data>
+  <data name="Dialogs_UpdateSystemClock_PrimaryButton">
+    <value>Cómo actualizar el reloj del sistema</value>
+  </data>
+  <data name="Dialogs_UpdateSystemClock_Title">
+    <value>Actualizar el reloj del sistema</value>
+  </data>
+  <data name="Dialogs_WelcomeB2B_Description">
+    <value>Sencillo, sin interrupciones y seguro. Protéjase en línea y acceda de forma segura a los sitios, el software y los archivos de su organización.</value>
+  </data>
+  <data name="Dialogs_WelcomeToProton_Title">
+    <value>Le damos la bienvenida a Proton VPN</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnFree_Description">
+    <value>Navegue de forma privada, acceda a contenido bloqueado y disfrute la libertad digital sin límite de datos o velocidad.</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnFree_NoLogs">
+    <value>VPN certificada sin registros</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnFree_NoLogs_Description">
+    <value>Su actividad está protegida por las leyes de privacidad suizas. Nunca le rastrearemos en línea ni compartiremos sus datos con terceros.</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_BrowseFreely">
+    <value>Navegue con libertad desde cualquier lugar</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_BrowseFreely_Description_One">
+    <value>Oculte su ubicación virtual y experimente internet desde nuestro {0} país disponible.</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_BrowseFreely_Description_Other">
+    <value>Oculte su ubicación virtual y experimente internet desde cualquiera de nuestros {0} países disponibles.</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_ProtectDevices">
+    <value>Proteja 10 dispositivos a la vez</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_ProtectDevices_Description">
+    <value>Amplíe la protección mediante VPN a su computadora, dispositivo móvil, navegador, TV y más. </value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_Stream">
+    <value>Streaming en alta resolución</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_Stream_Description">
+    <value>Mire películas y programas de TV de todo el mundo sin comprometer la velocidad ni la calidad.</value>
+  </data>
+  <data name="Dialogs_WelcomeToVpnPlus_Title">
+    <value>Le damos la bienvenida a VPN Plus</value>
+  </data>
+  <data name="Dialogs_WelcomeUnlimited_Description">
+    <value>Ha desbloqueado todas las funciones premium de Proton VPN, Mail, Calendar, Drive y Pass.</value>
+  </data>
+  <data name="Dialogs_WelcomeUnlimited_Title">
+    <value>Le damos la bienvenida a {0}</value>
+    <comment>Title to welcome the user after an account upgrade. {0} is a placeholder for the name of the new plan (eg. Proton Unlimited, Proton Duo, Proton Family).</comment>
+  </data>
+  <data name="Dialogs_WhatsNew_LanConnections_Description">
+    <value>Ahora puede conectarse a impresoras, altavoces y otros dispositivos en su red local (LAN), evitando el túnel VPN.</value>
+  </data>
+  <data name="Dialogs_WhatsNew_LanConnections_Title">
+    <value>Conexiones LAN</value>
+  </data>
+  <data name="Dialogs_WhatsNew_PortNumber_Description">
+    <value>Cuando la redirección de puertos está activada, ahora verá su número de puerto activo en la pantalla de inicio.</value>
+  </data>
+  <data name="Dialogs_WhatsNew_PortNumber_Title">
+    <value>Número de puerto activo</value>
+  </data>
+  <data name="Dialogs_WhatsNew_TakeALook">
+    <value>Eche un vistazo</value>
+  </data>
+  <data name="Dialogs_WhatsNew_Title">
+    <value>Novedades</value>
+  </data>
+  <data name="Dialogs_WhatsNew_TrayApp_Description">
+    <value>Ahora puede conectar, desconectar y cambiar su conexión por defecto desde la bandeja del sistema.</value>
+  </data>
+  <data name="Dialogs_WhatsNew_TrayApp_Title">
+    <value>Nueva aplicación de la bandeja del sistema</value>
+  </data>
+  <data name="ExcludedLocations_SmartDiscovery_Prompt_ExcludeLocations">
+    <value>Excluir ubicaciones</value>
+  </data>
+  <data name="ExcludedLocations_SmartDiscovery_Prompt_Message">
+    <value>Si hay ubicaciones a las que no quiere conectarse automáticamente, puede excluirlas de «País más rápido o aleatorio».</value>
+  </data>
+  <data name="ExcludedLocations_SmartDiscovery_Prompt_Skip">
+    <value>Omitir</value>
+  </data>
+  <data name="ExcludedLocations_SmartDiscovery_Prompt_Title">
+    <value>¿No es el país que desea?</value>
+  </data>
+  <data name="ExcludedLocations_TeachingTip_ActionButton">
+    <value>Excluir ubicaciones</value>
+  </data>
+  <data name="ExcludedLocations_TeachingTip_CloseButton">
+    <value>Quizás más tarde</value>
+  </data>
+  <data name="ExcludedLocations_TeachingTip_Subtitle">
+    <value>Ahora puede excluir países y ciudades de las conexiones más rápidas o aleatorias.</value>
+  </data>
+  <data name="ExcludedLocations_TeachingTip_Title">
+    <value>Evitar ubicaciones no deseadas</value>
+  </data>
+  <data name="Exit_Confirmation_Title">
+    <value>¿Salir de Proton VPN?</value>
+  </data>
+  <data name="Exit_Message">
+    <value>Desconectando de la VPN...</value>
+  </data>
+  <data name="Exit_Title">
+    <value>Salir de Proton VPN</value>
+  </data>
+  <data name="Flyouts_Country_Description1">
+    <value>Navegar sin una VPN le deja vulnerable a las restricciones de internet basadas en la ubicación.</value>
+  </data>
+  <data name="Flyouts_Country_Description2">
+    <value>Los sitios web pueden usar geobloqueos para restringir el contenido a determinadas ubicaciones. Los gobiernos también pueden ordenar a los ISP (proveedores de servicios de Internet) que bloqueen determinados sitios web en su país.</value>
+  </data>
+  <data name="Flyouts_Country_Description3">
+    <value>Una VPN hace que parezca que está navegando desde otro lugar, protegiéndole de la vigilancia y la censura.</value>
+  </data>
+  <data name="Flyouts_Country_Title">
+    <value>País</value>
+  </data>
+  <data name="Flyouts_Country_Warning">
+    <value>Conéctese a una VPN para cambiar su ubicación virtual</value>
+  </data>
+  <data name="Flyouts_IpAddress_Description_Connected">
+    <value>La IP de la VPN enmascara su dirección IP real. Esto hace que parezca que navega desde la ubicación de su VPN, por lo que su actividad online no se puede vincular a su dispositivo.</value>
+  </data>
+  <data name="Flyouts_IpAddress_Description_Disconnected1">
+    <value>Los sitios web y los ISP (proveedores de servicios de Internet) pueden usar este código único para vincular su ubicación e historial de navegación a su dispositivo.</value>
+  </data>
+  <data name="Flyouts_IpAddress_Description_Disconnected2">
+    <value>Una VPN enmascara su dirección IP, lo que dificulta que su actividad pueda ser rastreada hasta usted.</value>
+  </data>
+  <data name="Flyouts_IpAddress_KnowledgeBaseLinkTitle">
+    <value>¿Qué es una dirección IP?</value>
+  </data>
+  <data name="Flyouts_IpAddress_Title">
+    <value>Dirección IP</value>
+  </data>
+  <data name="Flyouts_IpAddress_VpnIp">
+    <value>IP de VPN</value>
+  </data>
+  <data name="Flyouts_IpAddress_VpnIpv4">
+    <value>VPN IPv4</value>
+  </data>
+  <data name="Flyouts_IpAddress_VpnIpv6">
+    <value>VPN IPv6</value>
+  </data>
+  <data name="Flyouts_IpAddress_YourIp">
+    <value>Su IP</value>
+  </data>
+  <data name="Flyouts_IpAddress_YourIpIsVisible">
+    <value>Su dirección IP es visible</value>
+  </data>
+  <data name="Flyouts_Isp_Description1">
+    <value>Su ISP (proveedor de servicio de internet) es la empresa que le conecta a internet.</value>
+  </data>
+  <data name="Flyouts_Isp_Description2">
+    <value>Pueden registrar su actividad online. En algunos países, pueden vender sus datos a anunciantes. En otros, pueden verse obligados a entregárselos al gobierno.</value>
+  </data>
+  <data name="Flyouts_Isp_Description3">
+    <value>Una VPN oculta su dirección IP, lo que lo protege de la interferencia de su ISP.</value>
+  </data>
+  <data name="Flyouts_Isp_KnowledgeBaseLinkTitle">
+    <value>¿Qué es un proveedor de servicio de internet (ISP)?</value>
+  </data>
+  <data name="Flyouts_Isp_Title">
+    <value>Proveedor</value>
+  </data>
+  <data name="Flyouts_Isp_Warning">
+    <value>Su proveedor puede ver qué sitios web visita</value>
+  </data>
+  <data name="Flyouts_KillSwitch_Advanced_Success">
+    <value>Bloquea todo el acceso a internet cuando no está conectado a Proton VPN</value>
+  </data>
+  <data name="Flyouts_KillSwitch_Info">
+    <value>Su dirección IP podría estar expuesta si su conexión VPN se cae</value>
+  </data>
+  <data name="Flyouts_KillSwitch_Info_Disconnected">
+    <value>El interruptor de bloqueo avanzado desactiva su internet para proteger su dirección IP mientras no está conectado a Proton VPN.</value>
+  </data>
+  <data name="Flyouts_KillSwitch_Standard_Success">
+    <value>Si su conexión VPN cae, se le desconectará de internet hasta que la VPN se restaure</value>
+  </data>
+  <data name="Flyouts_KillSwitch_Warning_Connected">
+    <value>El interruptor de bloqueo avanzado se aplica incluso si desconecta la VPN intencionalmente</value>
+  </data>
+  <data name="Flyouts_KillSwitch_Warning_Disconnected">
+    <value>Para volver a conectarse, conéctese a una VPN o desactive el interruptor de bloqueo avanzado</value>
+  </data>
+  <data name="Flyouts_NetShield_AdsMalwareTrackersAdultContent_Success">
+    <value>Está protegido contra anuncios, rastreadores, malware y contenido para adultos.</value>
+  </data>
+  <data name="Flyouts_NetShield_AdsMalwareTrackers_Success">
+    <value>Está protegido de anuncios, rastreadores y malware.</value>
+  </data>
+  <data name="Flyouts_NetShield_Info">
+    <value>Proteja su navegación en sitios web y aplicaciones.</value>
+  </data>
+  <data name="Flyouts_NetShield_MalwareOnly_Success">
+    <value>Solo está protegido del malware.</value>
+  </data>
+  <data name="Flyouts_NetShield_Upsell_Description">
+    <value>Bloquee anuncios, rastreadores, malware y contenido para adultos con VPN Plus.</value>
+  </data>
+  <data name="Flyouts_NetShield_Upsell_Title">
+    <value>Disfrute una navegación sin anuncios</value>
+  </data>
+  <data name="Flyouts_PortForwarding_ActivePort">
+    <value>Número de puerto activo</value>
+  </data>
+  <data name="Flyouts_PortForwarding_ActivePort_Error">
+    <value>No se puede recuperar el número de puerto activo. Reinicie su conexión e intente de nuevo.</value>
+  </data>
+  <data name="Flyouts_PortForwarding_ActivePort_Info">
+    <value>Ingrese el número de puerto activo en su cliente torrent o aplicación P2P para mejorar el rendimiento.</value>
+  </data>
+  <data name="Flyouts_PortForwarding_Info">
+    <value>Mejora sus velocidades de descarga peer-to-peer</value>
+  </data>
+  <data name="Flyouts_PortForwarding_Upsell_Description">
+    <value>Mejore el rendimiento del intercambio de archivos peer-to-peer (P2P) con VPN Plus.</value>
+  </data>
+  <data name="Flyouts_PortForwarding_Upsell_Title">
+    <value>Mejore la velocidad P2P</value>
+  </data>
+  <data name="Flyouts_PortForwarding_Warning">
+    <value>Conéctese a un servidor P2P para mejorar la velocidad de descarga de torrents</value>
+  </data>
+  <data name="Flyouts_Protocol_Description">
+    <value>Un protocolo VPN determina cómo se cifra y transmite el tráfico a través de la VPN.</value>
+  </data>
+  <data name="Flyouts_Protocol_KnowledgeBaseLinkTitle">
+    <value>¿Cuál protocolo VPN es el mejor?</value>
+  </data>
+  <data name="Flyouts_Protocol_Title">
+    <value>Protocolo</value>
+  </data>
+  <data name="Flyouts_ServerLoad_Description">
+    <value>La carga del servidor muestra qué tan cerca está un servidor de su capacidad máxima. Una carga alta del servidor puede ralentizar la conexión.</value>
+  </data>
+  <data name="Flyouts_ServerLoad_High">
+    <value>Alta (entre 91 % y 100 %)</value>
+  </data>
+  <data name="Flyouts_ServerLoad_High_Description">
+    <value>La VPN puede funcionar más lenta de lo normal.</value>
+  </data>
+  <data name="Flyouts_ServerLoad_KnowledgeBaseLinkTitle">
+    <value>¿Qué es la carga del servidor?</value>
+  </data>
+  <data name="Flyouts_ServerLoad_Low">
+    <value>Baja (entre 1 % y 75 %)</value>
+  </data>
+  <data name="Flyouts_ServerLoad_Low_Description">
+    <value>Velocidades ultrarrápidas</value>
+  </data>
+  <data name="Flyouts_ServerLoad_Medium">
+    <value>Media (entre 76 % y 90 %)</value>
+  </data>
+  <data name="Flyouts_ServerLoad_Medium_Description">
+    <value>Poco probable que afecte la velocidad de conexión</value>
+  </data>
+  <data name="Flyouts_ServerLoad_Title">
+    <value>Carga del servidor</value>
+  </data>
+  <data name="Flyouts_Speed_Description1">
+    <value>Muestra cuántos datos pasan por el túnel VPN en tiempo real.</value>
+  </data>
+  <data name="Flyouts_Speed_Description2">
+    <value>Esto se basa en la actividad actual de su dispositivo. En la mayoría de los casos, no representa la velocidad máxima de la VPN.</value>
+  </data>
+  <data name="Flyouts_Speed_Download">
+    <value>Descarga</value>
+    <comment>Refers to the download speed (e.g., Download [new line] 10 MB/s).</comment>
+  </data>
+  <data name="Flyouts_Speed_KnowledgeBaseLinkTitle">
+    <value>Explicación de la velocidad y el tráfico de la VPN</value>
+  </data>
+  <data name="Flyouts_Speed_Title">
+    <value>Tráfico actual</value>
+  </data>
+  <data name="Flyouts_Speed_Upload">
+    <value>Carga</value>
+    <comment>Refers to the upload speed (e.g., Upload [new line] 2.5 MB/s).</comment>
+  </data>
+  <data name="Flyouts_SplitTunneling_Excluded_Apps_One">
+    <value>Aplicación excluida ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Excluded_Apps_Other">
+    <value>Aplicaciones excluidas ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Excluded_Ips_One">
+    <value>Dirección IP excluida ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Excluded_Ips_Other">
+    <value>Direcciones IP excluidas ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Info">
+    <value>Permite que las aplicaciones y direcciones IP de confianza se conecten sin protección VPN</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Inverse_Info">
+    <value>Solo estas aplicaciones y direcciones IP se conectan mediante VPN. El resto del tráfico no está protegido.</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Protected_Apps_One">
+    <value>Aplicación protegida ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Protected_Apps_Other">
+    <value>Aplicaciones protegidas ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Protected_Ips_One">
+    <value>Dirección IP protegida ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Protected_Ips_Other">
+    <value>Direcciones IP protegidas ({0})</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Standard_Info">
+    <value>Estas aplicaciones y direcciones IP se conectan sin protección VPN. Todo el tráfico restante está protegido.</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Upsell_Description">
+    <value>Divida el tráfico en túneles VPN y no VPN con VPN Plus.</value>
+  </data>
+  <data name="Flyouts_SplitTunneling_Upsell_Title">
+    <value>Obtenga lo mejor de ambos mundos</value>
+  </data>
+  <data name="Flyouts_Volume_Description">
+    <value>Muestra la cantidad total de datos pasados a través del túnel VPN desde que se conectó.</value>
+  </data>
+  <data name="Flyouts_Volume_Download">
+    <value>Descarga</value>
+    <comment>Refers to the downloaded volume (e.g., Download [new line] 250 MB).</comment>
+  </data>
+  <data name="Flyouts_Volume_Title">
+    <value>Tráfico total</value>
+  </data>
+  <data name="Flyouts_Volume_Upload">
+    <value>Carga</value>
+    <comment>Refers to the uploaded volume (e.g., Upload [new line] 250 MB).</comment>
+  </data>
+  <data name="Format_Size_Bytes">
+    <value>{0} B</value>
+    <comment>Format a size in Bytes. {0} is a place holder for the number of Bytes (eg. 30 B)</comment>
+  </data>
+  <data name="Format_Size_Exabytes">
+    <value>{0} EB</value>
+    <comment>Format a size in Exabytes. {0} is a place holder for the number of Exabytes (eg. 30 EB)</comment>
+  </data>
+  <data name="Format_Size_Gigabytes">
+    <value>{0} GB</value>
+    <comment>Format a size in Gigabytes. {0} is a place holder for the number of Gigabytes (eg. 30 GB)</comment>
+  </data>
+  <data name="Format_Size_Kilobytes">
+    <value>{0} KB</value>
+    <comment>Format a size in Kilobytes. {0} is a place holder for the number of Kilobytes (eg. 30 KB)</comment>
+  </data>
+  <data name="Format_Size_Megabytes">
+    <value>{0} MB</value>
+    <comment>Format a size in Megabytes. {0} is a place holder for the number of Megabytes (eg. 30 MB)</comment>
+  </data>
+  <data name="Format_Size_Petabytes">
+    <value>{0} PB</value>
+    <comment>Format a size in Petabytes. {0} is a place holder for the number of Petabytes (eg. 30 PB)</comment>
+  </data>
+  <data name="Format_Size_Terabytes">
+    <value>{0} TB</value>
+    <comment>Format a size in Terabytes. {0} is a place holder for the number of Terabytes (eg. 30 TB)</comment>
+  </data>
+  <data name="Format_SpeedUnit">
+    <value>Tráfico actual ({0})</value>
+    <comment>This string is used to format speed measurements in various units. The placeholder {0} will be replaced by the appropriate unit of measurement, such as B/s (Bytes per second), kB/s (Kilobytes per second), MB/s (Megabytes per second), and so on.</comment>
+  </data>
+  <data name="Format_Speed_BytesPerSecond">
+    <value>{0} B/s</value>
+    <comment>Format a speed in Bytes per second. {0} is a place holder for the number of Bytes per second (eg. 30 B/s)</comment>
+  </data>
+  <data name="Format_Speed_ExabytesPerSecond">
+    <value>{0} EB/s</value>
+    <comment>Format a speed in Exabytes per second. {0} is a place holder for the number of Exabytes per second (eg. 30 EB/s)</comment>
+  </data>
+  <data name="Format_Speed_GigabytesPerSecond">
+    <value>{0} GB/s</value>
+    <comment>Format a speed in Gigabytes per second. {0} is a place holder for the number of Gigabytes per second (eg. 30 GB/s)</comment>
+  </data>
+  <data name="Format_Speed_KilobytesPerSecond">
+    <value>{0} KB/s</value>
+    <comment>Format a speed in Kilobytes per second. {0} is a place holder for the number of Kilobytes per second (eg. 30 KB/s)</comment>
+  </data>
+  <data name="Format_Speed_MegabytesPerSecond">
+    <value>{0} MB/s</value>
+    <comment>Format a speed in Megabytes per second. {0} is a place holder for the number of Megabytes per second (eg. 30 MB/s)</comment>
+  </data>
+  <data name="Format_Speed_PetabytesPerSecond">
+    <value>{0} PB/s</value>
+    <comment>Format a speed in Petabytes per second. {0} is a place holder for the number of Petabytes per second (eg. 30 PB/s)</comment>
+  </data>
+  <data name="Format_Speed_TerabytesPerSecond">
+    <value>{0} TB/s</value>
+    <comment>Format a speed in Terabytes per second. {0} is a place holder for the number of Terabytes per second (eg. 30 TB/s)</comment>
+  </data>
+  <data name="Format_Time_Day_One">
+    <value>{0} día</value>
+  </data>
+  <data name="Format_Time_Day_Other">
+    <value>{0} días</value>
+  </data>
+  <data name="Format_Time_DayHour_One">
+    <value>{0} día {1} h</value>
+  </data>
+  <data name="Format_Time_DayHour_Other">
+    <value>{0} días {1} h</value>
+  </data>
+  <data name="Format_Time_Hours">
+    <value>{0} h</value>
+    <comment>Format a time as a number of hours. {0} is a placeholder for the number of hours (eg. 1 hr or 20 hr). Use abbreviations, no pluralization.</comment>
+  </data>
+  <data name="Format_Time_HoursMinutes">
+    <value>{0} h {1} min</value>
+    <comment>Format a time as a number of hours and minutes. {0} is a placeholder for the number of hours and {1} for the number of minutes (eg. 5 hr 36 min). Use abbreviations, no pluralization.</comment>
+  </data>
+  <data name="Format_Time_HoursMinutesSeconds_Short">
+    <value>hh\:mm\:ss</value>
+    <comment>Format a time as a number of hours, minutes and seconds in a short format. 'hh' is a placeholder for the number of hours, 'mm' is a placeholder for the number of minutes and 'ss' for the number of seconds. The separator (if any) needs to be escaped using '' character (eg. hh\:mm\:ss gives 01:05:36).</comment>
+  </data>
+  <data name="Format_Time_Hours_Ago_One">
+    <value>Hace {0} hora</value>
+  </data>
+  <data name="Format_Time_Hours_Ago_Other">
+    <value>Hace {0} horas</value>
+  </data>
+  <data name="Format_Time_Minutes">
+    <value>{0} min</value>
+    <comment>Format a time as a number of minutes. {0} is a placeholder for the number of minutes (eg. 1 min or 20 min). Use abbreviations, no pluralization.</comment>
+  </data>
+  <data name="Format_Time_MinutesSeconds">
+    <value>{0} min {1} s</value>
+    <comment>Format a time as a number of minutes and seconds. {0} is a placeholder for the number of minutes and {1} for the number of seconds (eg. 5 min 36 sec). Use abbreviations, no pluralization.</comment>
+  </data>
+  <data name="Format_Time_MinutesSeconds_Short">
+    <value>mm\:ss</value>
+    <comment>Format a time as a number of minutes and seconds in a short format. 'mm' is a placeholder for the number of minutes and 'ss' for the number of seconds. The separator (if any) needs to be escaped using '' character (eg. mm\:ss gives 05:36).</comment>
+  </data>
+  <data name="Format_Time_Minutes_Ago_One">
+    <value>Hace {0} minuto</value>
+  </data>
+  <data name="Format_Time_Minutes_Ago_Other">
+    <value>Hace {0} minutos</value>
+  </data>
+  <data name="Format_Time_Seconds">
+    <value>{0} s</value>
+    <comment>Format a time as a number of seconds. {0} is a placeholder for the number of second (eg. 1 sec or 20 sec). Use abbreviations for seconds, no pluralization.</comment>
+  </data>
+  <data name="Format_Time_Seconds_Ago_One">
+    <value>Hace {0} segundo</value>
+  </data>
+  <data name="Format_Time_Seconds_Ago_Other">
+    <value>Hace {0} segundos</value>
+  </data>
+  <data name="FreeConnections_P2PUpsell">
+    <value>Descargue archivos con BitTorrent y otros protocolos de intercambio de archivos</value>
+  </data>
+  <data name="FreeConnections_SecureCoreUpsell">
+    <value>Agregue otra capa de cifrado a su conexión VPN</value>
+  </data>
+  <data name="FreeConnections_TorUpsell">
+    <value>Use la red Tor sobre la conexión VPN para obtener privacidad adicional.</value>
+  </data>
+  <data name="FreeConnections_WorldwideCoverageUpsell">
+    <value>Obtenga cobertura global con VPN Plus</value>
+  </data>
+  <data name="Gateway_Fastest">
+    <value>Puerta de enlace más rápida</value>
+  </data>
+  <data name="Gateway_Random">
+    <value>Puerta de enlace aleatoria</value>
+  </data>
+  <data name="Gateways_Page_Description">
+    <value>Conéctese a una puerta de enlace para acceder a la VPN de su organización.</value>
+  </data>
+  <data name="Gateways_Page_Title">
+    <value>Puertas de enlace</value>
+  </data>
+  <data name="Home_Account_SignOut">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Home_Account_SignOut_Confirmation_Title">
+    <value>¿Cerrar sesión de {0}?</value>
+    <comment>{0} is a placeholder for the username</comment>
+  </data>
+  <data name="Home_ConnectionCard_ChangeDefaultConnection">
+    <value>Cambiar la conexión por defecto</value>
+  </data>
+  <data name="Home_ConnectionCard_ChangeServer">
+    <value>Cambiar servidor</value>
+  </data>
+  <data name="Home_ConnectionDetails_AdvancedKillSwitchActivated">
+    <value>Interruptor de bloqueo avanzado activado</value>
+  </data>
+  <data name="Home_ConnectionDetails_ConnectToRestoreConnection">
+    <value>Conéctese a la VPN para restaurar su conexión a internet.</value>
+  </data>
+  <data name="Home_ConnectionDetails_Connecting">
+    <value>Conectando</value>
+  </data>
+  <data name="Home_ConnectionDetails_ConnectingSubLabel">
+    <value>Protegiendo su identidad digital...</value>
+  </data>
+  <data name="Home_ConnectionDetails_Country">
+    <value>País</value>
+  </data>
+  <data name="Home_ConnectionDetails_Isp">
+    <value>Proveedor</value>
+  </data>
+  <data name="Home_ConnectionDetails_Protected">
+    <value>Protegido</value>
+  </data>
+  <data name="Home_ConnectionDetails_Protocol">
+    <value>Protocolo</value>
+  </data>
+  <data name="Home_ConnectionDetails_ServerLoad">
+    <value>Carga del servidor</value>
+  </data>
+  <data name="Home_ConnectionDetails_TwoFactorRequired_Description">
+    <value>Vuelva a autenticarse en el portal 2FA de su organización para continuar.</value>
+  </data>
+  <data name="Home_ConnectionDetails_TwoFactorRequired_Title">
+    <value>2FA expirado</value>
+  </data>
+  <data name="Home_ConnectionDetails_Unprotected">
+    <value>No protegido</value>
+  </data>
+  <data name="Home_ConnectionDetails_UnprotectedSubLabel">
+    <value>Cifre su actividad en línea conectándose a una VPN.</value>
+  </data>
+  <data name="Home_ConnectionDetails_Volume">
+    <value>Tráfico total</value>
+  </data>
+  <data name="Home_ConnectionDetails_VpnIp">
+    <value>IP de VPN</value>
+  </data>
+  <data name="Home_ConnectionDetails_YourIpAddress">
+    <value>Su dirección IP</value>
+  </data>
+  <data name="Home_FreeConnections_About">
+    <value>Más información acerca de las conexiones gratuitas</value>
+  </data>
+  <data name="Home_NetShield_AdsBlocked_One">
+    <value>Anuncio bloqueado</value>
+  </data>
+  <data name="Home_NetShield_AdsBlocked_Other">
+    <value>Anuncios bloqueados</value>
+  </data>
+  <data name="Home_NetShield_AdsBlocked_Description">
+    <value>Los anuncios son espacios o ventanas emergentes con publicidad que aparecen en sitios web y aplicaciones.</value>
+  </data>
+  <data name="Home_NetShield_DataSaved">
+    <value>De datos ahorrados</value>
+  </data>
+  <data name="Home_NetShield_DataSaved_Description">
+    <value>Ahorro de datos aproximado al bloquear anuncios no deseados, rastreadores y malware.</value>
+  </data>
+  <data name="Home_NetShield_TrackersStopped_One">
+    <value>Rastreador detenido</value>
+  </data>
+  <data name="Home_NetShield_TrackersStopped_Other">
+    <value>Rastreadores detenidos</value>
+  </data>
+  <data name="Home_NetShield_TrackersStopped_Description">
+    <value>Los rastreadores son cookies y sitios web de terceros que recopilan, almacenan y venden información acerca de su actividad en línea.</value>
+  </data>
+  <data name="Home_Recents_Pin">
+    <value>Anclar</value>
+  </data>
+  <data name="Home_Recents_Restricted">
+    <value>Servidor disponible con VPN Plus</value>
+  </data>
+  <data name="Home_Recents_ServerUnderMaintenance">
+    <value>Servidor en mantenimiento</value>
+  </data>
+  <data name="Home_Recents_Title">
+    <value>Recientes</value>
+  </data>
+  <data name="Home_Recents_Unpin">
+    <value>Desanclar</value>
+  </data>
+  <data name="Home_TitleBar_Menu_About">
+    <value>Acerca de</value>
+  </data>
+  <data name="Home_TitleBar_Menu_Account">
+    <value>Cuenta</value>
+  </data>
+  <data name="Home_TitleBar_Menu_ExitTheApp">
+    <value>Salir de la aplicación</value>
+  </data>
+  <data name="Home_TitleBar_Menu_Help">
+    <value>Ayuda</value>
+  </data>
+  <data name="Home_TitleBar_Menu_Help_WhatsTheIssue">
+    <value>¿Cuál es el problema?</value>
+  </data>
+  <data name="Home_TitleBar_Menu_Settings">
+    <value>Ajustes</value>
+  </data>
+  <data name="Home_TitleBar_Menu_Signout">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Home_TitleBar_Menu_UpdateNow">
+    <value>Actualizar ahora</value>
+  </data>
+  <data name="LoadingPage_Tip">
+    <value>Un mundo mejor comienza con la privacidad y la libertad digitales.</value>
+  </data>
+  <data name="Login_Error_GetSessionDetailsFailed">
+    <value>Hubo un error al recuperar los detalles de la sesión. Inténtelo nuevamente.</value>
+  </data>
+  <data name="Login_Error_GuestHoleFailedDueToMobileHotspot">
+    <value>No se ha podido iniciar sesión debido a la configuración de red de su dispositivo. Esto puede deberse al uso de un punto de acceso móvil, a otra aplicación VPN o a un software de máquina virtual. Revise su configuración de red o póngase en contacto con el servicio de soporte.</value>
+  </data>
+  <data name="Login_Error_IncorrectTwoFactorCode">
+    <value>Código incorrecto. Inténtelo nuevamente.</value>
+  </data>
+  <data name="Login_Error_MissingSrpDll_Message">
+    <value>Falta un archivo necesario para iniciar sesión en la instalación. Reinstale Proton VPN para solucionar este problema.</value>
+  </data>
+  <data name="Login_Error_MissingSrpDll_Title">
+    <value>No se puede iniciar sesión</value>
+  </data>
+  <data name="Login_Error_SessionExpired">
+    <value>La sesión expiró. Inicie sesión nuevamente.</value>
+    <comment>The message displayed in Login window when expired session is detected</comment>
+  </data>
+  <data name="Login_Error_SsoAuthFailed">
+    <value>Error con la autenticación SSO. Inténtelo nuevamente.</value>
+  </data>
+  <data name="Login_Error_TwoFactorFailed">
+    <value>Error con la autenticación en dos pasos. Inicie sesión nuevamente.</value>
+  </data>
+  <data name="Login_Error_WebAuthnNotSupported">
+    <value>La autenticación de la clave de seguridad no está disponible para su dispositivo o conexión de escritorio remoto.</value>
+  </data>
+  <data name="Login_TwoFactorForm_Authenticate">
+    <value>Autenticar</value>
+    <comment>Authenticate button inside two factor form during login</comment>
+  </data>
+  <data name="Login_TwoFactorForm_Subtitle">
+    <value>Código de autenticación de 6 dígitos</value>
+  </data>
+  <data name="Login_TwoFactorForm_Title">
+    <value>Autenticación de dos factores</value>
+  </data>
+  <data name="Login_TwoFactor_Authenticator">
+    <value>Aplicación de autenticación</value>
+  </data>
+  <data name="Login_TwoFactor_Digit1">
+    <value>Primer dígito</value>
+  </data>
+  <data name="Login_TwoFactor_Digit2">
+    <value>Segundo dígito</value>
+  </data>
+  <data name="Login_TwoFactor_Digit3">
+    <value>Tercer dígito</value>
+  </data>
+  <data name="Login_TwoFactor_Digit4">
+    <value>Cuarto dígito</value>
+  </data>
+  <data name="Login_TwoFactor_Digit5">
+    <value>Quinto dígito</value>
+  </data>
+  <data name="Login_TwoFactor_Digit6">
+    <value>Sexto dígito</value>
+  </data>
+  <data name="Login_TwoFactor_EnterCode">
+    <value>Ingrese su código</value>
+  </data>
+  <data name="Login_TwoFactor_NoMethodAvailable">
+    <value>No se encontraron métodos de autenticación de dos factores.</value>
+  </data>
+  <data name="Login_TwoFactor_SecurityKey">
+    <value>Llave de seguridad</value>
+  </data>
+  <data name="Login_TwoFactor_SecurityKey_Description">
+    <value>Inserte la llave U2F o FIDO vinculada a su cuenta de Proton.</value>
+  </data>
+  <data name="Main_Loading">
+    <value>Cargando. Espere...</value>
+    <comment>Message in the loading screen when starting the app</comment>
+  </data>
+  <data name="Main_Loading_SigningIn">
+    <value>Iniciando sesión, espere...</value>
+    <comment>Message in the loading screen when signing in</comment>
+  </data>
+  <data name="Main_Loading_SigningIn_Longer">
+    <value>Esto está tardando más de lo habitual, pero estamos trabajando en ello.</value>
+    <comment>Message in the loading screen when sign in action takes longer than expected</comment>
+  </data>
+  <data name="Main_Loading_SigningOut">
+    <value>Cerrando sesión, espere...</value>
+    <comment>Message in the loading screen when signing out</comment>
+  </data>
+  <data name="Map_ConnectTo">
+    <value>Conectar - {0}</value>
+    <comment>A label inside a map pin tooltip. {0} is a placeholder for country, state or city. (eg. "Connect - United States", "Connect - New York")</comment>
+  </data>
+  <data name="NoServers_ContactUs">
+    <value>Contáctenos</value>
+  </data>
+  <data name="NoServers_FailedToLoad">
+    <value>No pudimos cargar la lista de servidores.</value>
+  </data>
+  <data name="NoServers_NeedHelp">
+    <value>¿Necesita ayuda?</value>
+  </data>
+  <data name="NoServers_SignOut">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="NoServers_Tip">
+    <value>Pida a su administrador que active el acceso VPN en su cuenta.</value>
+  </data>
+  <data name="NoServers_Title">
+    <value>No hay conexiones VPN disponibles</value>
+  </data>
+  <data name="NoServers_UnderMaintenance_Tip">
+    <value>No se pudieron cargar los servidores. Haga clic en Actualizar para recargar la lista de servidores.</value>
+  </data>
+  <data name="Notifications_KillSwitch_Description">
+    <value>Para proteger su dirección IP, el interruptor de bloqueo bloquea su conexión de internet.</value>
+  </data>
+  <data name="Notifications_PortForwarding_CopyPortNumber">
+    <value>Copiar número de puerto</value>
+  </data>
+  <data name="Notifications_PortForwarding_Description">
+    <value>Vaya a su cliente de torrent o aplicación P2P e ingrese este número.</value>
+  </data>
+  <data name="Notifications_SessionLimit_Description">
+    <value>Ha alcanzado el límite máximo de dispositivos. Para reconectarse a una VPN, desconecte alguno de sus dispositivos.</value>
+  </data>
+  <data name="Notifications_SubscriptionExpired_Description_Connected">
+    <value>Se cambió su plan a Proton Free y le estamos reconectando al servidor gratuito más rápido.</value>
+  </data>
+  <data name="Notifications_UnsecureWifi_Description">
+    <value>Las redes wifi públicas son más vulnerables a amenazas. Conéctese a una VPN para navegar de forma segura.</value>
+  </data>
+  <data name="Notifications_UnsecureWifi_Title">
+    <value>Conexión Wi-Fi insegura detectada</value>
+  </data>
+  <data name="NpsSurvey_Title">
+    <value>Encuesta de Proton VPN</value>
+    <comment>The window title displayed at the top of the NPS (Net Promoter Score) survey</comment>
+  </data>
+  <data name="Overlay_Ipv6Disabled_Description">
+    <value>Para incluir direcciones IPv6, necesita permitir conexiones IPv6 a través del túnel VPN.</value>
+  </data>
+  <data name="Overlay_Ipv6Disabled_PrimaryButton">
+    <value>Activar IPv6</value>
+  </data>
+  <data name="Overlay_Ipv6Disabled_SecondaryButton">
+    <value>Ahora no</value>
+  </data>
+  <data name="Overlay_Ipv6Disabled_Title">
+    <value>IPv6 está desactivado</value>
+  </data>
+  <data name="Overlay_OutdatedClient_Action">
+    <value>Actualizar ahora</value>
+  </data>
+  <data name="Overlay_OutdatedClient_Message">
+    <value>Esta versión de la aplicación está desactualizada. Debe actualizarla para continuar usando Proton VPN.</value>
+  </data>
+  <data name="Overlay_OutdatedClient_Title">
+    <value>Actualice Proton VPN para continuar</value>
+  </data>
+  <data name="Overlay_P2P_Bullet1_Description">
+    <value>Nuestros servidores P2P (entre pares) le permiten acceder a redes P2P al tiempo que protegen su dirección IP y actividad en línea.</value>
+  </data>
+  <data name="Overlay_P2P_Bullet1_Header">
+    <value>¿Qué es una VPN P2P?</value>
+  </data>
+  <data name="Overlay_P2P_Bullet2_Description">
+    <value>Las redes P2P permiten que dos dispositivos se conecten y transfieran datos sin pasar por un servidor central. </value>
+  </data>
+  <data name="Overlay_P2P_Bullet2_Header">
+    <value>¿Qué es una red P2P?</value>
+  </data>
+  <data name="Overlay_P2P_Bullet3_Description">
+    <value>  •  Descarga de archivos torrent
+  •  Mejora del desempeño de los juegos y las videollamadas en línea
+  •  Conexión a dispositivos de red de área local (LAN)</value>
+  </data>
+  <data name="Overlay_P2P_Bullet3_Header">
+    <value>¿Para qué se usan las redes P2P?</value>
+  </data>
+  <data name="Overlay_P2P_LearnMore">
+    <value>¿Qué es P2P?</value>
+  </data>
+  <data name="Overlay_P2P_Title">
+    <value>P2P</value>
+  </data>
+  <data name="Overlay_Profile_Description1">
+    <value>Los perfiles son conexiones VPN personalizadas que pueden adaptarse a sus necesidades y guardarse para un acceso rápido.</value>
+  </data>
+  <data name="Overlay_Profile_Description2">
+    <value>Establezca su ubicación preferida y optimice sus ajustes para seguridad, velocidad, videojuegos o cualquier otro uso.</value>
+  </data>
+  <data name="Overlay_Profile_LearnMore">
+    <value>¿Qué es un perfil VPN?</value>
+  </data>
+  <data name="Overlay_Profile_Title">
+    <value>Perfiles</value>
+  </data>
+  <data name="Overlay_SecureCore_Description1">
+    <value>Secure Core le conecta a su servidor de destino a traves de un servidor VPN secundario de seguridad máxima.</value>
+  </data>
+  <data name="Overlay_SecureCore_Description2">
+    <value>Este nivel alto de protección podría causar latencias mayores y velocidades menores.</value>
+  </data>
+  <data name="Overlay_SecureCore_LearnMore">
+    <value>¿Qué es Secure Core?</value>
+  </data>
+  <data name="Overlay_SecureCore_SecureCoreConnection">
+    <value>Conexión VPN
+Secure Core</value>
+  </data>
+  <data name="Overlay_SecureCore_SecureCoreConnection_Latency">
+    <value>Latencia mayor</value>
+  </data>
+  <data name="Overlay_SecureCore_SecureCoreConnection_Privacy">
+    <value>Privacidad avanzada</value>
+  </data>
+  <data name="Overlay_SecureCore_StandardConnection">
+    <value>Conexión VPN
+estándar</value>
+  </data>
+  <data name="Overlay_SecureCore_StandardConnection_Latency">
+    <value>Latencia baja</value>
+  </data>
+  <data name="Overlay_SecureCore_StandardConnection_Privacy">
+    <value>Nivel alto de privacidad</value>
+  </data>
+  <data name="Overlay_SecureCore_Title">
+    <value>Secure Core</value>
+  </data>
+  <data name="Overlay_ServerLoad_Description">
+    <value>La carga del servidor muestra qué tan cerca está un servidor de su capacidad máxima.
+
+Una carga alta del servidor puede ralentizar la conexión.</value>
+  </data>
+  <data name="Overlay_ServerLoad_HighRange_Description">
+    <value>La VPN puede funcionar más lenta de lo normal</value>
+  </data>
+  <data name="Overlay_ServerLoad_HighRange_Title">
+    <value>Alta (entre 91 % y 100 %)</value>
+  </data>
+  <data name="Overlay_ServerLoad_LearnMore">
+    <value>¿Qué es la carga del servidor?</value>
+  </data>
+  <data name="Overlay_ServerLoad_LowRange_Description">
+    <value>Velocidades ultrarrápidas</value>
+  </data>
+  <data name="Overlay_ServerLoad_LowRange_Title">
+    <value>Baja (entre 1 % y 75 %)</value>
+  </data>
+  <data name="Overlay_ServerLoad_MediumRange_Description">
+    <value>Poco probable que afecte la velocidad de la VPN</value>
+  </data>
+  <data name="Overlay_ServerLoad_MediumRange_Title">
+    <value>Media (entre 76 % y 90 %)</value>
+  </data>
+  <data name="Overlay_ServerLoad_Title">
+    <value>Carga del servidor</value>
+  </data>
+  <data name="Overlay_SmartRouting_Description1">
+    <value>Smart Routing nos permite ofrecer cobertura VPN en países de difícil acceso.</value>
+  </data>
+  <data name="Overlay_SmartRouting_Description2">
+    <value>Cuando se conecta a un servidor de Smart Routing, parecerá que está navegando en el país de destino, aunque el servidor físico esté ubicado en otro lugar.</value>
+  </data>
+  <data name="Overlay_SmartRouting_Description3">
+    <value>Smart Routing se usa normalmente para eludir leyes contra la privacidad y otras formas de censura.</value>
+  </data>
+  <data name="Overlay_SmartRouting_Header">
+    <value>Le conecta a su país destino a través de servidores ubicados físicamente en algún lugar: {0}.</value>
+    <comment>{0} is a placeholder for the countries where the physical servers are. Can be either one country or multiple countries separated with comma.</comment>
+  </data>
+  <data name="Overlay_SmartRouting_LearnMore">
+    <value>¿Qué es Smart Routing?</value>
+  </data>
+  <data name="Overlay_SmartRouting_Title">
+    <value>Smart Routing</value>
+  </data>
+  <data name="Overlay_Tor_Description">
+    <value>Conéctese a un servidor Tor para acceder a servicios ocultos y sitios onion usando cualquier navegador.</value>
+  </data>
+  <data name="Overlay_Tor_LearnMore">
+    <value>Cómo acceder a la red Tor</value>
+  </data>
+  <data name="Overlay_Tor_Title">
+    <value>Tor</value>
+  </data>
+  <data name="Profile_CustomSettings_Description">
+    <value>Los ajustes del perfil sobreescribirán los ajustes de VPN cuando se conecte.</value>
+  </data>
+  <data name="Profile_CustomSettings_Header">
+    <value>Agregar ajustes personalizados</value>
+  </data>
+  <data name="Profile_CustomSettings_Hide">
+    <value>Ocultar ajustes</value>
+  </data>
+  <data name="Profile_CustomSettings_Show">
+    <value>Mostrar ajustes</value>
+  </data>
+  <data name="Profile_NatType_Conflict_Description">
+    <value>Esto desactivará la redirección de puertos para este perfil.</value>
+  </data>
+  <data name="Profile_NetShield_Conflict_Description">
+    <value>Esto desactivará el DNS personalizado para este perfil.</value>
+  </data>
+  <data name="Profile_Options_Application">
+    <value>Aplicación</value>
+  </data>
+  <data name="Profile_Options_Application_Select">
+    <value>Seleccione una aplicación</value>
+  </data>
+  <data name="Profile_Options_ConnectAndGo_Application">
+    <value>Abrir una aplicación</value>
+  </data>
+  <data name="Profile_Options_ConnectAndGo_PrivateBrowsingMode">
+    <value>Usar modo de navegación privada</value>
+  </data>
+  <data name="Profile_Options_ConnectAndGo_Website">
+    <value>Abrir un sitio web</value>
+  </data>
+  <data name="Profile_Options_Description">
+    <value>Abra automáticamente un sitio web o aplicación de su elección cuando se conecte a este perfil.</value>
+  </data>
+  <data name="Profile_Options_Header">
+    <value>Conectar y listo</value>
+  </data>
+  <data name="Profile_Options_Url">
+    <value>URL del sitio web</value>
+  </data>
+  <data name="Profile_Options_Url_Error">
+    <value>Ingrese una URL válida</value>
+  </data>
+  <data name="Profile_PortForwarding_Conflict_Description">
+    <value>Esto cambiará el tipo de NAT para este perfil a Estricto (tipo 3).</value>
+  </data>
+  <data name="Profiles_Default_Gaming">
+    <value>Juegos</value>
+  </data>
+  <data name="Profiles_Default_MaxSecurity">
+    <value>Seguridad máxima</value>
+  </data>
+  <data name="Profiles_Default_P2P">
+    <value>P2P</value>
+  </data>
+  <data name="Profiles_Default_RandomConnection">
+    <value>Conexión aleatoria</value>
+  </data>
+  <data name="Profiles_Default_Streaming">
+    <value>Streaming EE. UU.</value>
+  </data>
+  <data name="Profiles_Default_WorkSchool">
+    <value>Trabajo/Escuela</value>
+  </data>
+  <data name="Profiles_Page_Description">
+    <value>Configure sus propios ajustes de VPN y conéctese con un solo clic</value>
+  </data>
+  <data name="Profiles_Page_Title">
+    <value>Perfiles</value>
+  </data>
+  <data name="Search_InputBox_Placeholder">
+    <value>Navegar desde...</value>
+  </data>
+  <data name="Search_NoInput_CityOrState">
+    <value>Ciudad o estado estadounidense</value>
+    <comment>The word used for one single city and one single United States state</comment>
+  </data>
+  <data name="Search_NoInput_Country">
+    <value>País</value>
+    <comment>The word used for one single country</comment>
+  </data>
+  <data name="Search_NoInput_Server">
+    <value>Servidor</value>
+    <comment>The word used for one single server</comment>
+  </data>
+  <data name="Search_NoInput_TrySearchingFor">
+    <value>Pruebe a buscar por...</value>
+  </data>
+  <data name="Search_NoResults_Description">
+    <value>Pruebe con una palabra clave diferente.</value>
+  </data>
+  <data name="Search_NoResults_Title">
+    <value>No se encontraron resultados</value>
+  </data>
+  <data name="Server">
+    <value>Servidor</value>
+  </data>
+  <data name="Server_Fastest">
+    <value>Servidor más rápido</value>
+  </data>
+  <data name="Server_Fastest_Free">
+    <value>Servidor gratuito más rápido</value>
+  </data>
+  <data name="Server_Feature_B2B">
+    <value>Puerta de enlace</value>
+  </data>
+  <data name="Server_Feature_B2B_Description">
+    <value>Acceda a los servidores de su organización</value>
+  </data>
+  <data name="Server_Feature_None">
+    <value>Estándar</value>
+  </data>
+  <data name="Server_Feature_P2P">
+    <value>P2P</value>
+  </data>
+  <data name="Server_Feature_P2P_Description">
+    <value>Optimizado para torrent</value>
+  </data>
+  <data name="Server_Feature_SecureCore">
+    <value>Secure Core</value>
+  </data>
+  <data name="Server_Feature_SecureCore_Description">
+    <value>Doble protección</value>
+  </data>
+  <data name="Server_Feature_Tor">
+    <value>Tor</value>
+  </data>
+  <data name="Server_Free">
+    <value>Servidor gratuito</value>
+  </data>
+  <data name="Server_Random">
+    <value>Servidor aleatorio</value>
+  </data>
+  <data name="Servers">
+    <value>Servidores</value>
+  </data>
+  <data name="Settings_About_Changelog">
+    <value>Registro de cambios</value>
+  </data>
+  <data name="Settings_About_CurrentVersion">
+    <value>Versión actual</value>
+  </data>
+  <data name="Settings_About_FailedToFetch">
+    <value>No se pudo cargar la información del registro de cambios.</value>
+  </data>
+  <data name="Settings_About_LearnMore">
+    <value>Más información</value>
+  </data>
+  <data name="Settings_About_Licensing">
+    <value>Licencia</value>
+  </data>
+  <data name="Settings_About_Loading">
+    <value>Cargando</value>
+  </data>
+  <data name="Settings_About_Title">
+    <value>Acerca de</value>
+  </data>
+  <data name="Settings_Account_Account">
+    <value>Cuenta</value>
+  </data>
+  <data name="Settings_Account_Exit">
+    <value>Salir de la aplicación</value>
+  </data>
+  <data name="Settings_Account_SignOut">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Settings_AppVersion">
+    <value>Versión de la aplicación</value>
+  </data>
+  <data name="Settings_Censorship_Footer">
+    <value>Estas estadísticas no contienen su dirección IP y no pueden usarse para identificarle. Nunca las compartiremos con terceros.</value>
+  </data>
+  <data name="Settings_Censorship_ShareCrashReports">
+    <value>Compartir reportes de error anónimos</value>
+  </data>
+  <data name="Settings_Censorship_ShareCrashReports_Description">
+    <value>Los reportes de error nos ayuda a corregir errores, detectar cortafuegos y evitar bloqueos de VPN.</value>
+  </data>
+  <data name="Settings_Censorship_ShareStatistics">
+    <value>Compartir estadísticas de uso anónimas</value>
+  </data>
+  <data name="Settings_Censorship_ShareStatistics_Description">
+    <value>Los datos de uso nos ayudan a superar los bloqueos de VPN y mejorar el desempeño de la aplicación.</value>
+  </data>
+  <data name="Settings_Common_Apply">
+    <value>Aplicar</value>
+    <comment>Apply action. Used to apply changes made on a settings page</comment>
+  </data>
+  <data name="Settings_Common_IpAddresses_AlreadyExists">
+    <value>Ya se añadió la dirección.</value>
+  </data>
+  <data name="Settings_Common_IpAddresses_Invalid">
+    <value>Ingrese una dirección IPv4 o IPv6 válida</value>
+  </data>
+  <data name="Settings_Common_IpAddresses_Watermark">
+    <value>192.0.2.0</value>
+    <comment>Watermark for the IP Address field in the Custom DNS servers settings page</comment>
+  </data>
+  <data name="Settings_Connection">
+    <value>Conexión</value>
+  </data>
+  <data name="Settings_Connection_AdvancedSettings">
+    <value>Ajustes avanzados</value>
+  </data>
+  <data name="Settings_Connection_Advanced_AlternativeRouting">
+    <value>Ruta alternativa</value>
+  </data>
+  <data name="Settings_Connection_Advanced_AlternativeRouting_Description">
+    <value>Si los servicios de Proton están bloqueados debido a restricciones de red, intentaremos usar enrutamiento de red alternativo para conectarle a nuestros sitios.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers">
+    <value>Servidores DNS personalizados</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_AddNew">
+    <value>Añadir un servidor DNS nuevo</value>
+    <comment>Label above an input field where users can enter a new DNS server IP address.</comment>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_Conflict_Description">
+    <value>Cuando se conecte con un servidor DNS personalizado, no podrá usar NetShield.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_Conflict_Title">
+    <value>¿Activar servidores DNS personalizados?</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_Description">
+    <value>Conéctese a Proton VPN usando su propio sistema de nombre de dominio (DNS). Use solo servidores DNS en los que confíe.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_Footer">
+    <value>Trataremos de conectar los servidores en orden. Si ninguno funciona, se utilizará el DNS predeterminado de Proton VPN.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_FormattedHeader">
+    <value>Servidores DNS ({0})</value>
+    <comment>Header for the list of Custom DNS servers defined. {0} is a placeholder for the number of DNS servers in the list. (eg. "DNS servers (4)")</comment>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_Header">
+    <value>Servidores DNS</value>
+  </data>
+  <data name="Settings_Connection_Advanced_CustomDnsServers_Select">
+    <value>Seleccionar servidores DNS</value>
+  </data>
+  <data name="Settings_Connection_Advanced_Ipv6">
+    <value>Soporte IPv6</value>
+  </data>
+  <data name="Settings_Connection_Advanced_Ipv6LeakProtection">
+    <value>Protección contra filtraciones IPv6</value>
+  </data>
+  <data name="Settings_Connection_Advanced_Ipv6LeakProtection_Description">
+    <value>Evita filtraciones de datos al bloquear el tráfico IPv6 que no pasa a través del túnel VPN.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_Ipv6_Description">
+    <value>Permite que el tráfico IPv6 pase a través del túnel VPN. Esto mejora la compatibilidad con los sitios web y servicios IPv6.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_LanConnections">
+    <value>Permitir las conexiones LAN</value>
+  </data>
+  <data name="Settings_Connection_Advanced_LanConnections_Description">
+    <value>Le permite conectarse a impresoras, altavoces y otros dispositivos en la red local.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_LanConnections_LocalDns_Description">
+    <value>Permite conectarse a dispositivos mediante mDNS, usando nombres del tipo 'My-Printer' o 'router.local' en lugar de la dirección IP. El DNS estándar se sigue enrutando a través del túnel VPN. Deshabilitado por defecto para maximizar la velocidad de la VPN.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_LanConnections_LocalDns_Title">
+    <value>Acceder a dispositivos por nombre</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType">
+    <value>Tipo de NAT</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Conflict_Description">
+    <value>No podrá usar la redirección de puertos con NAT moderada.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Conflict_Title">
+    <value>¿Activar NAT moderada?</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Description">
+    <value>Seleccione un tipo de traducción de dirección de red para la conexión.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Moderate">
+    <value>Moderada (tipo 2)</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Moderate_Description">
+    <value>Cierta restricción en los datos que entran en su red. Esta opción es la mejor para juegos en línea.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Strict">
+    <value>Estricta (tipo 3)</value>
+  </data>
+  <data name="Settings_Connection_Advanced_NatType_Strict_Description">
+    <value>Restringe los datos que entran en su red. Esta opción es más segura, pero puede dificultar más las conexiones de juegos entre pares.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_OpenVpnDriver_Tap">
+    <value>Enlaza el tráfico de red. Es más lento que TUN, pero necesario para algunas configuraciones de redes heredadas o especiales.</value>
+  </data>
+  <data name="Settings_Connection_Advanced_OpenVpnDriver_Tun_Description">
+    <value>Enruta el tráfico entre diferentes redes. TUN puede ser más rápido y estable que TAP.</value>
+  </data>
+  <data name="Settings_Connection_ConnectionPreferences">
+    <value>Preferencias de conexión</value>
+  </data>
+  <data name="Settings_Connection_ConnectionPreferences_Description">
+    <value>Conexión por defecto y ubicaciones excluidas</value>
+  </data>
+  <data name="Settings_Connection_CustomDns_Conflict_Information_WhenDisabled">
+    <value>El DNS personalizado no se puede activar porque está conectado a un perfil con NetShield activado.</value>
+  </data>
+  <data name="Settings_Connection_CustomDns_Conflict_Information_WhenEnabled">
+    <value>El DNS personalizado está desactivado porque está conectado a un perfil con NetShield activado.</value>
+  </data>
+  <data name="Settings_Connection_Default">
+    <value>Conexión predeterminada</value>
+  </data>
+  <data name="Settings_Connection_Default_Fastest">
+    <value>País más rápido</value>
+  </data>
+  <data name="Settings_Connection_Default_Fastest_Description">
+    <value>El mejor servidor en función de su ubicación</value>
+  </data>
+  <data name="Settings_Connection_Default_Last">
+    <value>Última conexión</value>
+  </data>
+  <data name="Settings_Connection_Default_Last_Description">
+    <value>Su conexión usada más recientemente</value>
+  </data>
+  <data name="Settings_Connection_Default_Random">
+    <value>País aleatorio</value>
+  </data>
+  <data name="Settings_Connection_Default_Random_Description">
+    <value>Diferente servidor cada vez que se conecta</value>
+  </data>
+  <data name="Settings_Connection_Default_Recents">
+    <value>Recientes</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations">
+    <value>Ubicaciones excluidas</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations_Cities">
+    <value>Ciudades</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations_Countries">
+    <value>Países</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations_Description">
+    <value>Las ubicaciones seleccionadas no se usarán cuando se conecte en modo Más rápido o Aleatorio.</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations_NoLocations">
+    <value>No hay ubicaciones disponibles</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations_Search">
+    <value>Seleccionar...</value>
+  </data>
+  <data name="Settings_Connection_ExcludedLocations_States">
+    <value>Estados</value>
+  </data>
+  <data name="Settings_Connection_KillSwitch">
+    <value>Interruptor de bloqueo</value>
+  </data>
+  <data name="Settings_Connection_KillSwitch_Advanced">
+    <value>Avanzado</value>
+  </data>
+  <data name="Settings_Connection_KillSwitch_Advanced_Description">
+    <value>Permite la conexión a internet solo cuando establezca la conexión con Proton VPN. El interruptor de bloqueo avanzado seguirá activo incluso si reinicia su dispositivo.</value>
+  </data>
+  <data name="Settings_Connection_KillSwitch_Description">
+    <value>Protege su dirección IP mediante la desconexión de internet si pierde la conexión VPN.</value>
+  </data>
+  <data name="Settings_Connection_KillSwitch_Standard">
+    <value>Estándar</value>
+  </data>
+  <data name="Settings_Connection_KillSwitch_Standard_Description">
+    <value>Se desconecta automáticamente si se pierde la conexión VPN.</value>
+  </data>
+  <data name="Settings_Connection_NetShield">
+    <value>NetShield</value>
+  </data>
+  <data name="Settings_Connection_NetShield_BlockAdsMalwareTrackers">
+    <value>Bloquee anuncios, rastreadores y malware</value>
+  </data>
+  <data name="Settings_Connection_NetShield_BlockAdsMalwareTrackersAdultContent">
+    <value>Bloquee anuncios, rastreadores, malware y contenido para adultos</value>
+  </data>
+  <data name="Settings_Connection_NetShield_BlockMalwareOnly">
+    <value>Bloquear solo malware</value>
+  </data>
+  <data name="Settings_Connection_NetShield_Conflict_Description">
+    <value>Cuando NetShield esté activado, no podrá conectarse con un servidor DNS personalizado.</value>
+  </data>
+  <data name="Settings_Connection_NetShield_Conflict_Information">
+    <value>NetShield no es compatible con DNS personalizado.</value>
+  </data>
+  <data name="Settings_Connection_NetShield_Conflict_Title">
+    <value>¿Activar NetShield?</value>
+  </data>
+  <data name="Settings_Connection_NetShield_Description">
+    <value>Proteja su navegación en sitios web y aplicaciones.</value>
+  </data>
+  <data name="Settings_Connection_NetShield_Footer">
+    <value>Algunos sitios web podrían no cargarse bien cuando se bloquean los anuncios y rastreadores.</value>
+  </data>
+  <data name="Settings_Connection_NetShield_PrivacyPanel">
+    <value>Panel de privacidad de NetShield</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding">
+    <value>Redirección de puertos</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_ActivePort">
+    <value>Número de puerto activo:</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_ActivePort_Copy">
+    <value>Copiar número de puerto</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Conflict_Description">
+    <value>No podrá usar la NAT moderada cuando la redirección de puertos esté activada.</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Conflict_Title">
+    <value>¿Activar la redirección de puertos?</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Description">
+    <value>Mejora la velocidad de descarga de torrents y juegos permitiendo conexiones P2P directas a través de un puerto específico.</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Footer">
+    <value>Para usar la redirección de puertos, conéctese a un servidor que admita P2P.</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_LastChanged">
+    <value>Último cambio: {0}</value>
+    <comment>Indicates when the active port was changed for the last time. {0} is a placeholder for the time. (eg. "Last changed: 5 minutes ago" or "Last changed: May 20, at 14:32")</comment>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Loading">
+    <value>Cargando...</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Notifications">
+    <value>Notificaciones</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Notifications_Description">
+    <value>Reciba una notificación cuando cambie su número de puerto activo.</value>
+  </data>
+  <data name="Settings_Connection_PortForwarding_Unavailable">
+    <value>No disponible</value>
+  </data>
+  <data name="Settings_Connection_Protocol">
+    <value>Protocolo</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling">
+    <value>Túnel dividido</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Excluded_Description">
+    <value>Seleccione las aplicaciones que se excluirán de la conexión VPN</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Excluded_FormattedHeader">
+    <value>Aplicaciones excluidas ({0})</value>
+    <comment>Header for the list of apps to exclude for Split Tunneling. {0} is a placeholder for the number of selected apps in the list. (eg. "Excluded apps (2)")</comment>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Excluded_Header">
+    <value>Aplicaciones excluidas</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_FilesFilterName">
+    <value>Archivos de la aplicación</value>
+    <comment>Describe the name of the filter used to select executable files in the Open file dialog</comment>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Included_Description">
+    <value>Seleccione las aplicaciones que se incluirán en la conexión VPN</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Included_FormattedHeader">
+    <value>Aplicaciones incluidas ({0})</value>
+    <comment>Header for the list of apps to include for Split Tunneling. {0} is a placeholder for the number of selected apps in the list. (eg. "Included apps (2)")</comment>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Included_Header">
+    <value>Aplicaciones incluidas</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Apps_Select">
+    <value>Seleccionar aplicaciones</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Description">
+    <value>Personalice su conexión decidiendo qué aplicaciones y direcciones IP desea proteger con VPN.</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Inverse">
+    <value>Modo de inclusión</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Inverse_Description">
+    <value>Solo las aplicaciones y direcciones IP seleccionadas se conectan mediante VPN. El resto del tráfico no está protegido.</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Inverse_Short">
+    <value>Incluir</value>
+    <comment>Shorter version (if possible) of "Include mode". To be used when available space is limited.</comment>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_AddNew">
+    <value>Añadir nueva dirección IPv4 o IPv6</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Excluded_Description">
+    <value>Seleccione las direcciones IP que se excluirán de la conexión VPN</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Excluded_FormattedHeader">
+    <value>Direcciones IP excluidas ({0})</value>
+    <comment>Header for the list of IP addresses to exclude for Split Tunneling. {0} is a placeholder for the number of selected IP addresses in the list. (eg. "Excluded IP addresses (2)")</comment>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Excluded_Header">
+    <value>Direcciones IP excluidas</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Included_Description">
+    <value>Seleccione las direcciones IP que se incluirán en la conexión VPN</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Included_FormattedHeader">
+    <value>Direcciones IP incluidas ({0})</value>
+    <comment>Header for the list of IP addresses to include for Split Tunneling. {0} is a placeholder for the number of selected IP addresses in the list. (eg. "Included IP addresses (2)")</comment>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Included_Header">
+    <value>Direcciones IP incluidas</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_IpAddresses_Select">
+    <value>Seleccionar direcciones IP</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Standard">
+    <value>Modo de exclusión</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Standard_Description">
+    <value>Las aplicaciones y direcciones IP seleccionadas están excluidas de la conexión VPN.</value>
+  </data>
+  <data name="Settings_Connection_SplitTunneling_Standard_Short">
+    <value>Excluir</value>
+    <comment>Shorter version (if possible) of "Exclude mode". To be used when available space is limited.</comment>
+  </data>
+  <data name="Settings_Connection_VpnAccelerator">
+    <value>VPN Accelerator</value>
+  </data>
+  <data name="Settings_DiscardChanges_Confirmation_Action">
+    <value>Descartar los cambios</value>
+  </data>
+  <data name="Settings_DiscardChanges_Confirmation_Cancel">
+    <value>Seguir editando</value>
+  </data>
+  <data name="Settings_DiscardChanges_Confirmation_Title">
+    <value>¿Descartar los cambios sin guardar?</value>
+  </data>
+  <data name="Settings_General">
+    <value>General</value>
+  </data>
+  <data name="Settings_General_AutoStartup">
+    <value>Inicio automático</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoConnect">
+    <value>Conexión automática</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoConnect_Description">
+    <value>Se conecta automáticamente a su conexión predeterminada cuando se abre Proton VPN.</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoLaunch">
+    <value>Iniciar automáticamente</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoLaunch_Description">
+    <value>Proton VPN se abrirá automáticamente cuando inicie sesión en su dispositivo</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoLaunch_Desktop">
+    <value>Abrir en el escritorio</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoLaunch_SystemTray">
+    <value>Minimizar a la bandeja del sistema</value>
+  </data>
+  <data name="Settings_General_AutoStartup_AutoLaunch_Taskbar">
+    <value>Minimizar a la barra de tareas</value>
+  </data>
+  <data name="Settings_General_AutoStartup_Description">
+    <value>Configure la aplicación para que se inicie o conecte automáticamente.</value>
+  </data>
+  <data name="Settings_General_AutomaticUpdates">
+    <value>Actualizaciones automáticas</value>
+  </data>
+  <data name="Settings_General_AutomaticUpdates_Description">
+    <value>Verifica e instala automáticamente las actualizaciones de Proton VPN.</value>
+  </data>
+  <data name="Settings_General_BetaAccess">
+    <value>Acceso beta</value>
+  </data>
+  <data name="Settings_General_BetaAccess_Description">
+    <value>Obtenga acceso anticipado y ayúdenos a probar las versiones nuevas de Proton VPN.</value>
+  </data>
+  <data name="Settings_General_Language">
+    <value>Idioma</value>
+  </data>
+  <data name="Settings_General_Notifications">
+    <value>Notificaciones</value>
+  </data>
+  <data name="Settings_General_Notifications_Description">
+    <value>Reciba notificaciones sobre los cambios en el estado de su conexión.</value>
+  </data>
+  <data name="Settings_General_OpenVpnNetworkDriver">
+    <value>Controlador de red OpenVPN</value>
+  </data>
+  <data name="Settings_General_Theme">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Improve">
+    <value>Mejorar Proton</value>
+  </data>
+  <data name="Settings_Improve_Censorship">
+    <value>Ayúdenos a combatir la censura</value>
+  </data>
+  <data name="Settings_OperatingSystemVersion">
+    <value>Versión del sistema operativo</value>
+  </data>
+  <data name="Settings_OverriddenByProfile_Description1">
+    <value>Este ajuste está conectado a su perfil activo.</value>
+  </data>
+  <data name="Settings_OverriddenByProfile_Description2">
+    <value>Edite su perfil para realizar cambios o desconéctese para editar sus ajustes generales de VPN.</value>
+  </data>
+  <data name="Settings_OverriddenByProfile_Tagline">
+    <value>Estos ajustes están conectados al perfil '{0}' y solo se pueden gestionar en Perfiles.</value>
+    <comment>{0} is a placeholder for the profile name</comment>
+  </data>
+  <data name="Settings_OverriddenByProfile_Title">
+    <value>Administrar {0} en los perfiles</value>
+    <comment>{0} is a placeholder for the name of the settings being overridden by the profile. (eg. Manage NetShield in Profiles)</comment>
+  </data>
+  <data name="Settings_Page_Title">
+    <value>Ajustes</value>
+  </data>
+  <data name="Settings_Protocols_Explanation">
+    <value>Un protocolo VPN determina cómo se mueven los datos entre un servidor VPN y su dispositivo.</value>
+  </data>
+  <data name="Settings_Protocols_OpenVpnTcp_Description">
+    <value>De eficacia demostrada, sometido a numerosas pruebas y seguro. OpenVPN es confiable en condiciones de red deficientes, pero podría no ser tan rápido como otros protocolos.</value>
+  </data>
+  <data name="Settings_Protocols_OpenVpnTcp_Title">
+    <value>OpenVPN</value>
+  </data>
+  <data name="Settings_Protocols_OpenVpnUdp_Description">
+    <value>De eficacia demostrada, sometido a numerosas pruebas y seguro. OpenVPN es menos eficiente con la batería que otros protocolos.</value>
+  </data>
+  <data name="Settings_Protocols_OpenVpnUdp_Title">
+    <value>OpenVPN</value>
+  </data>
+  <data name="Settings_Protocols_ProTunTcp_Description">
+    <value>Nuestra estructura nueva basada en WireGuard para una mejor estabilidad, funcionalidad y resistencia a la censura.</value>
+  </data>
+  <data name="Settings_Protocols_ProTunTcp_Title">
+    <value>Proton WireGuard</value>
+  </data>
+  <data name="Settings_Protocols_ProTunTls_Description">
+    <value>Nuestra estructura nueva basada en WireGuard para una mejor estabilidad, funcionalidad y resistencia a la censura.</value>
+  </data>
+  <data name="Settings_Protocols_ProTunTls_Title">
+    <value>Proton Stealth</value>
+  </data>
+  <data name="Settings_Protocols_ProTunUdp_Description">
+    <value>Nuestra estructura nueva basada en WireGuard para una mejor estabilidad, funcionalidad y resistencia a la censura.</value>
+  </data>
+  <data name="Settings_Protocols_ProTunUdp_Title">
+    <value>Proton WireGuard</value>
+  </data>
+  <data name="Settings_Protocols_ProtonProtocols_Description">
+    <value>Use la implementación propia de WireGuard de Proton VPN. Esta es una función experimental, por lo que podría notar algo de inestabilidad al probarla.</value>
+  </data>
+  <data name="Settings_Protocols_ProtonProtocols_Title">
+    <value>Protocolos de Proton</value>
+  </data>
+  <data name="Settings_Protocols_Smart_Description">
+    <value>Selecciona automáticamente el mejor protocolo para su conexión.</value>
+  </data>
+  <data name="Settings_Protocols_Smart_Title">
+    <value>Smart</value>
+  </data>
+  <data name="Settings_Protocols_TcpCategory">
+    <value>Confiabilidad (TCP)</value>
+  </data>
+  <data name="Settings_Protocols_UdpCategory">
+    <value>Velocidad (UDP)</value>
+  </data>
+  <data name="Settings_Protocols_WireGuardTcp_Description">
+    <value>Protocolo de última generación para seguridad y desempeño.</value>
+  </data>
+  <data name="Settings_Protocols_WireGuardTcp_Title">
+    <value>WireGuard</value>
+  </data>
+  <data name="Settings_Protocols_WireGuardTls_Description">
+    <value>Supera los bloqueos de VPN ocultando su conexión VPN a los censores. Stealth es resistente a DPI (inspección profunda de paquetes), pero puede no ser tan rápido como otros protocolos.</value>
+  </data>
+  <data name="Settings_Protocols_WireGuardTls_Title">
+    <value>Stealth</value>
+  </data>
+  <data name="Settings_Protocols_WireGuardUdp_Description">
+    <value>Protocolo de última generación para seguridad y desempeño.</value>
+  </data>
+  <data name="Settings_Protocols_WireGuardUdp_Title">
+    <value>WireGuard</value>
+  </data>
+  <data name="Settings_Reconnection_Title">
+    <value>Reconecte para aplicar los cambios</value>
+  </data>
+  <data name="Settings_RestoreDefault">
+    <value>Restaurar los ajustes predeterminados</value>
+  </data>
+  <data name="Settings_RestoreDefaultAndReconnect_Confirmation_Action">
+    <value>Restaurar y reconectar</value>
+  </data>
+  <data name="Settings_RestoreDefault_Confirmation_Action">
+    <value>Restaurar los ajustes predeterminados</value>
+  </data>
+  <data name="Settings_RestoreDefault_Confirmation_Message">
+    <value>Esta acción restablecerá los ajustes de Proton VPN a su estado original.</value>
+  </data>
+  <data name="Settings_RestoreDefault_Confirmation_Title">
+    <value>¿Restaurar los ajustes predeterminados?</value>
+  </data>
+  <data name="Settings_SelectedProtocol_OpenVpnTcp">
+    <value>OpenVPN (TCP)</value>
+  </data>
+  <data name="Settings_SelectedProtocol_OpenVpnUdp">
+    <value>OpenVPN (UDP)</value>
+  </data>
+  <data name="Settings_SelectedProtocol_ProTunTcp">
+    <value>WireGuard de Proton (TCP)</value>
+  </data>
+  <data name="Settings_SelectedProtocol_ProTunTls">
+    <value>Proton Stealth</value>
+  </data>
+  <data name="Settings_SelectedProtocol_ProTunUdp">
+    <value>WireGuard de Proton (UDP)</value>
+  </data>
+  <data name="Settings_SelectedProtocol_Smart">
+    <value>Smart</value>
+  </data>
+  <data name="Settings_SelectedProtocol_WireGuardTcp">
+    <value>WireGuard (TCP)</value>
+  </data>
+  <data name="Settings_SelectedProtocol_WireGuardTls">
+    <value>Stealth</value>
+  </data>
+  <data name="Settings_SelectedProtocol_WireGuardUdp">
+    <value>WireGuard (UDP)</value>
+  </data>
+  <data name="Settings_Support">
+    <value>Soporte</value>
+  </data>
+  <data name="Settings_Support_DebugLogs">
+    <value>Registros de depuración</value>
+  </data>
+  <data name="Settings_Support_DebugLogs_Application">
+    <value>Registros de la aplicación</value>
+  </data>
+  <data name="Settings_Support_DebugLogs_ErrorMessage">
+    <value>No se pudo encontrar la carpeta de registros.</value>
+  </data>
+  <data name="Settings_Support_DebugLogs_Service">
+    <value>Registros del servicio</value>
+  </data>
+  <data name="Settings_Support_ReportIssue">
+    <value>Reportar un problema</value>
+  </data>
+  <data name="Settings_Support_SupportCenter">
+    <value>Centro de soporte</value>
+  </data>
+  <data name="Settings_Theme_Dark">
+    <value>Oscuro</value>
+  </data>
+  <data name="Settings_Theme_Default">
+    <value>Predeterminado</value>
+  </data>
+  <data name="Settings_Theme_Light">
+    <value>Claro</value>
+  </data>
+  <data name="Settings_VpnAccelerator_Description">
+    <value>Aumente la velocidad de su conexión en hasta un 400 % con tecnologías que mejoran el desempeño.</value>
+  </data>
+  <data name="SignIn_Form_AdvancedKillSwitchDescription">
+    <value>El interruptor de bloqueo avanzado está bloqueando la conexión a internet.</value>
+  </data>
+  <data name="SignIn_Form_BestSecureVpnForSpeed">
+    <value>La mejor VPN segura para aumentar la velocidad</value>
+  </data>
+  <data name="SignIn_Form_CreateAccount">
+    <value>Crear cuenta</value>
+    <comment>A button inside sign in form</comment>
+  </data>
+  <data name="SignIn_Form_Description">
+    <value>Ingrese los detalles de su cuenta de Proton.</value>
+  </data>
+  <data name="SignIn_Form_DisableKillSwitch">
+    <value>Desactivar el interruptor de bloqueo</value>
+  </data>
+  <data name="SignIn_Form_Email">
+    <value>Correo electrónico</value>
+  </data>
+  <data name="SignIn_Form_ForgotUsername">
+    <value>¿Olvidó su nombre de usuario?</value>
+    <comment>Help button at the bottom of the login window</comment>
+  </data>
+  <data name="SignIn_Form_Help">
+    <value>Ayuda</value>
+    <comment>Help button at the bottom of the login window</comment>
+  </data>
+  <data name="SignIn_Form_NoLogsPolicy">
+    <value>Política de cero registros</value>
+  </data>
+  <data name="SignIn_Form_OpenSource">
+    <value>Código abierto</value>
+  </data>
+  <data name="SignIn_Form_Password">
+    <value>Contraseña</value>
+  </data>
+  <data name="SignIn_Form_PasswordError">
+    <value>Ingrese su contraseña</value>
+    <comment>An error message is displayed when the user attempts to sign in without entering a password</comment>
+  </data>
+  <data name="SignIn_Form_ReportAnIssue">
+    <value>Reportar un problema</value>
+    <comment>Help button at the bottom of the login window</comment>
+  </data>
+  <data name="SignIn_Form_ResetPassword">
+    <value>¿Olvidó la contraseña?</value>
+    <comment>Help button at the bottom of the login window</comment>
+  </data>
+  <data name="SignIn_Form_SignIn">
+    <value>Iniciar sesión</value>
+    <comment>A button inside sign in form</comment>
+  </data>
+  <data name="SignIn_Form_SignInWithSso">
+    <value>Iniciar sesión con SSO</value>
+  </data>
+  <data name="SignIn_Form_SwissBased">
+    <value>Con sede en Suiza</value>
+  </data>
+  <data name="SignIn_Form_Title">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="SignIn_Form_TroubleSigningIn">
+    <value>Centro de Soporte</value>
+    <comment>A button at the bottom of the login window inside Get help popup</comment>
+  </data>
+  <data name="SignIn_Form_Username">
+    <value>Correo electrónico o nombre de usuario</value>
+  </data>
+  <data name="SignIn_Form_UsernameError">
+    <value>Ingrese su correo electrónico o nombre de usuario</value>
+    <comment>An error message is displayed when the user attempts to sign in without entering a username</comment>
+  </data>
+  <data name="SignIn_KillSwitch_Disabled">
+    <value>El interruptor de bloqueo está desactivado</value>
+  </data>
+  <data name="State_Fastest">
+    <value>Estado más rápido</value>
+    <comment>State describes a country state such as California or Arizona in the US</comment>
+  </data>
+  <data name="State_Random">
+    <value>Estado aleatorio</value>
+    <comment>State describes a country state such as California or Arizona in the US</comment>
+  </data>
+  <data name="SystemNotification_Connected">
+    <value>Ahora tiene protección</value>
+  </data>
+  <data name="SystemNotification_ConnectedTo">
+    <value>Conectado a {0}.</value>
+    <comment>{0} is a placeholder for a country and server name (eg. Connected to Netherlands #342342).</comment>
+  </data>
+  <data name="SystemNotification_Disconnected">
+    <value>Sin conexión</value>
+  </data>
+  <data name="SystemNotification_P2PWarning_Description">
+    <value>Desbloquee el torrenting y los juegos en línea a través de protocolos P2P (peer-to-peer) con servidores VPN de pago.</value>
+  </data>
+  <data name="SystemNotification_P2PWarning_Title">
+    <value>P2P no disponible con VPN Free</value>
+  </data>
+  <data name="SystemNotification_StreamingWarning_Description">
+    <value>Algunos sitios web y servicios de streaming bloquean a los usuarios de VPN gratuitas. Actualice a Proton VPN Plus para omitir estos bloqueos.</value>
+  </data>
+  <data name="SystemNotification_StreamingWarning_Title">
+    <value>¿Sitio web bloqueado?</value>
+  </data>
+  <data name="System_Tray_Actions_Connect">
+    <value>Conectar</value>
+  </data>
+  <data name="System_Tray_Actions_Disconnect">
+    <value>Desconectar</value>
+  </data>
+  <data name="System_Tray_Actions_ExitApplication">
+    <value>Salir</value>
+  </data>
+  <data name="System_Tray_Actions_OpenApplication">
+    <value>Abrir {0}</value>
+    <comment>Button displayed in the tray icon to open the Proton VPN application. {0} is a placeholder for the name of the application (eg. "Open Proton VPN")</comment>
+  </data>
+  <data name="Tray_Actions_ExitApplication">
+    <value>Salir</value>
+  </data>
+  <data name="Tray_Actions_OpenApplication">
+    <value>Abrir {0}</value>
+    <comment>Button displayed in the tray window to open the Proton VPN application. {0} is a placeholder for the name of the application (eg. "Open Proton VPN")</comment>
+  </data>
+  <data name="Tray_Actions_OpenApplicationToSignIn">
+    <value>Abrir la aplicación para iniciar sesión</value>
+  </data>
+  <data name="Unit_BytesPerSecond">
+    <value>B/s</value>
+    <comment>Unit for Bytes per second</comment>
+  </data>
+  <data name="Unit_ExabytesPerSecond">
+    <value>EB/s</value>
+    <comment>Unit for Exabytes per second</comment>
+  </data>
+  <data name="Unit_GigabytesPerSecond">
+    <value>GB/s</value>
+    <comment>Unit for Gigabytes per second</comment>
+  </data>
+  <data name="Unit_KilobytesPerSecond">
+    <value>KB/s</value>
+    <comment>Unit for Kilobytes per second</comment>
+  </data>
+  <data name="Unit_MegabytesPerSecond">
+    <value>MB/s</value>
+    <comment>Unit for Megabytes per second</comment>
+  </data>
+  <data name="Unit_PetabytesPerSecond">
+    <value>PB/s</value>
+    <comment>Unit for Petabytes per second</comment>
+  </data>
+  <data name="Unit_TerabytesPerSecond">
+    <value>TB/s</value>
+    <comment>Unit for Terabytes per second</comment>
+  </data>
+  <data name="UpsellBanner_P2P_Description">
+    <value>Descargue archivos con BitTorrent y otros protocolos de intercambio de archivos.</value>
+  </data>
+  <data name="UpsellBanner_P2P_Title">
+    <value>Soporte P2P</value>
+  </data>
+  <data name="UpsellBanner_WrongCountry_Description">
+    <value>Cambie a un plan superior para elegir cualquier servidor.</value>
+  </data>
+  <data name="UpsellBanner_WrongCountry_Title">
+    <value>¿No es el país que quería?</value>
+  </data>
+  <data name="Upsell_Carousel_AdvancedSettings">
+    <value>Desbloquee personalizaciones de VPN avanzadas</value>
+  </data>
+  <data name="Upsell_Carousel_AdvancedSettings_DNS">
+    <value>Conéctese a la VPN con su sistema de nombres de dominio (DNS) personalizado</value>
+  </data>
+  <data name="Upsell_Carousel_AdvancedSettings_LAN">
+    <value>Acceda a los dispositivos de su red de área local (LAN) cuando se conecte</value>
+  </data>
+  <data name="Upsell_Carousel_AdvancedSettings_ModerateNAT">
+    <value>Pásese a la NAT de tipo 2 (moderada) para mejorar su experiencia de juego</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices">
+    <value>Conecte hasta 10 dispositivos simultáneamente</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms">
+    <value>Use Proton VPN en diferentes plataformas</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms_Android">
+    <value>Android y Android TV</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms_Browser">
+    <value>Navegador</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms_Linux">
+    <value>Linux</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms_MacOS">
+    <value>macOS</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms_Windows">
+    <value>Windows</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Platforms_iOS">
+    <value>iOS</value>
+  </data>
+  <data name="Upsell_Carousel_MultipleDevices_Privacy">
+    <value>Seguridad y privacidad en todos sus dispositivos</value>
+  </data>
+  <data name="Upsell_Carousel_NetShield">
+    <value>Disfrute una navegación sin anuncios</value>
+  </data>
+  <data name="Upsell_Carousel_NetShield_Block">
+    <value>Bloquee anuncios y rastreadores con NetShield</value>
+  </data>
+  <data name="Upsell_Carousel_NetShield_Protection">
+    <value>Proteja su dispositivo contra malware</value>
+  </data>
+  <data name="Upsell_Carousel_P2P">
+    <value>Desbloquee las descargas y el intercambio de archivos entre pares (P2P)</value>
+  </data>
+  <data name="Upsell_Carousel_P2P_Discretion">
+    <value>Oculte su dirección IP a su proveedor de servicios y a sus pares</value>
+  </data>
+  <data name="Upsell_Carousel_P2P_PortForwarding">
+    <value>Aumente la velocidad P2P con redirección de puertos</value>
+  </data>
+  <data name="Upsell_Carousel_P2P_Speed">
+    <value>Velocidades de carga y descarga aumentadas</value>
+  </data>
+  <data name="Upsell_Carousel_Platforms_More">
+    <value>+ más</value>
+    <comment>This label indicates that there are more platforms available than the ones listed. The plus sign is important.</comment>
+  </data>
+  <data name="Upsell_Carousel_Profiles">
+    <value>Obtenga acceso rápido a sus conexiones frecuentes</value>
+  </data>
+  <data name="Upsell_Carousel_Profiles_Convenience">
+    <value>Establezca un perfil como su conexión por defecto para conectarse en 1 clic</value>
+  </data>
+  <data name="Upsell_Carousel_Profiles_Creation">
+    <value>Cree y guarde su propia configuración VPN con Perfiles</value>
+  </data>
+  <data name="Upsell_Carousel_Profiles_Customization">
+    <value>Personalice su ubicación, protocolo y ajustes</value>
+  </data>
+  <data name="Upsell_Carousel_SecureCore">
+    <value>Agregue una capa adicional de protección a su conexión</value>
+  </data>
+  <data name="Upsell_Carousel_SecureCore_Encryption">
+    <value>Duplique el cifrado con Secure Core</value>
+  </data>
+  <data name="Upsell_Carousel_SecureCore_Protection">
+    <value>Protéjase de los ataques de red</value>
+  </data>
+  <data name="Upsell_Carousel_SecureCore_Routing">
+    <value>Enrute a través de servidores ultraseguros en Suiza, Suecia e Islandia</value>
+  </data>
+  <data name="Upsell_Carousel_Speed">
+    <value>Navegue a velocidades aún más altas</value>
+  </data>
+  <data name="Upsell_Carousel_Speed_Acceleration">
+    <value>Navegue hasta 400% más rápido con VPN Accelerator</value>
+  </data>
+  <data name="Upsell_Carousel_Speed_Access">
+    <value>Acceda a servidores más rápidos y menos concurridos</value>
+  </data>
+  <data name="Upsell_Carousel_Speed_Traffic">
+    <value>Obtenga velocidades de conexión de hasta 10 Gbps</value>
+  </data>
+  <data name="Upsell_Carousel_SplitTunneling">
+    <value>Obtenga lo mejor de ambos mundos</value>
+  </data>
+  <data name="Upsell_Carousel_SplitTunneling_Browsing">
+    <value>Navegue desde dos ubicaciones a la vez con túnel dividido</value>
+  </data>
+  <data name="Upsell_Carousel_SplitTunneling_Configuration">
+    <value>Autorice que sus aplicaciones y direcciones IP de confianza se conecten directamente a internet, al tiempo que protege todo lo demás con su VPN</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming">
+    <value>Vea sus películas y series favoritas en streaming</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Access">
+    <value>Acceda a series y películas geobloqueadas desde cualquier lugar</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Platforms_BBC">
+    <value>BBC iPlayer</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Platforms_Disney">
+    <value>Disney+</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Platforms_HBO">
+    <value>HBO Max</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Platforms_Netflix">
+    <value>Netflix</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Platforms_PrimeVideo">
+    <value>Amazon Prime Video</value>
+  </data>
+  <data name="Upsell_Carousel_Streaming_Speed">
+    <value>Vea videos en 4K sin almacenamiento en búfer, ralentizaciones ni limitaciones</value>
+  </data>
+  <data name="Upsell_Carousel_Title">
+    <value>Descubra VPN Plus</value>
+  </data>
+  <data name="Upsell_Carousel_Tor">
+    <value>Acceda a la red Tor para obtener privacidad adicional</value>
+  </data>
+  <data name="Upsell_Carousel_Tor_Access">
+    <value>Acceda a sitios ocultos y onion</value>
+  </data>
+  <data name="Upsell_Carousel_Tor_Browsing">
+    <value>Navegue en la red Tor usando su navegador habitual</value>
+  </data>
+  <data name="Upsell_Carousel_Tor_Protection">
+    <value>Proteja sus datos personales mientras navega</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage">
+    <value>Acceso a más de {0} en {1}</value>
+    <comment>Title for the worldwide coverage upsell feature page. {0} is a placeholder for the number of servers (eg. 100 secure servers) and {1} for the number of countries available (eg. 60 countries).</comment>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Censorship">
+    <value>Evite la censura con funciones avanzadas de seguridad y privacidad</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Countries_One">
+    <value>{0} país</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Countries_Other">
+    <value>{0} países</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Features">
+    <value>Streaming seguro, descargas por torrent y más</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Selection">
+    <value>Seleccione cualquier país de nuestra red mundial</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Servers_One">
+    <value>{0} servidor seguro</value>
+  </data>
+  <data name="Upsell_Carousel_WorldwideCoverage_Servers_Other">
+    <value>{0} servidores seguros</value>
+  </data>
+  <data name="VpnProtocol_OpenVPN_Tcp">
+    <value>OpenVPN (TCP)</value>
+  </data>
+  <data name="VpnProtocol_OpenVPN_Tcp_Description">
+    <value>De eficacia demostrada, sometido a numerosas pruebas y seguro</value>
+  </data>
+  <data name="VpnProtocol_OpenVPN_Udp">
+    <value>OpenVPN (UDP)</value>
+  </data>
+  <data name="VpnProtocol_OpenVPN_Udp_Description">
+    <value>De eficacia demostrada, sometido a numerosas pruebas y seguro</value>
+  </data>
+  <data name="VpnProtocol_ProTun_Tcp">
+    <value>WireGuard de Proton (TCP)</value>
+  </data>
+  <data name="VpnProtocol_ProTun_Tcp_Description">
+    <value>Protocolo de última generación para seguridad y desempeño</value>
+  </data>
+  <data name="VpnProtocol_ProTun_Tls">
+    <value>Proton Stealth</value>
+  </data>
+  <data name="VpnProtocol_ProTun_Tls_Description">
+    <value>Supere los bloqueos de VPN ocultando su conexión a los censuradores</value>
+  </data>
+  <data name="VpnProtocol_ProTun_Udp">
+    <value>WireGuard de Proton (UDP)</value>
+  </data>
+  <data name="VpnProtocol_ProTun_Udp_Description">
+    <value>Protocolo de última generación para seguridad y desempeño</value>
+  </data>
+  <data name="VpnProtocol_Smart">
+    <value>Smart</value>
+  </data>
+  <data name="VpnProtocol_WireGuard_Tcp">
+    <value>WireGuard (TCP)</value>
+  </data>
+  <data name="VpnProtocol_WireGuard_Tcp_Description">
+    <value>Protocolo de última generación para seguridad y desempeño</value>
+  </data>
+  <data name="VpnProtocol_WireGuard_Tls">
+    <value>Stealth</value>
+  </data>
+  <data name="VpnProtocol_WireGuard_Tls_Description">
+    <value>Supera los bloqueos de VPN ocultando su conexión a los censuradores</value>
+  </data>
+  <data name="VpnProtocol_WireGuard_Udp">
+    <value>WireGuard (UDP)</value>
+  </data>
+  <data name="VpnProtocol_WireGuard_Udp_Description">
+    <value>Protocolo de última generación para seguridad y desempeño</value>
+  </data>
+</root>
